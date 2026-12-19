@@ -17,6 +17,16 @@ export default defineConfig({
   description: 'Giáo trình Giải phẫu Người — Bộ môn Giải phẫu, Trường Đại học Y Hà Nội (NXB Y học, 2006)',
   cleanUrls: true,
   lastUpdated: false,
+  head: [
+    ['link', { rel: 'manifest', href: '/manifest.webmanifest' }],
+    ['meta', { name: 'theme-color', content: '#0f62fe' }],
+    ['meta', { name: 'mobile-web-app-capable', content: 'yes' }],
+    ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
+    ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'default' }],
+    ['meta', { name: 'apple-mobile-web-app-title', content: 'Giải Phẫu' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '192x192', href: '/icons/icon-192.png' }],
+    ['link', { rel: 'apple-touch-icon', href: '/icons/apple-touch-icon.png' }]
+  ],
   themeConfig: {
     siteTitle: 'Giải Phẫu Người',
     nav: [

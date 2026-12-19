@@ -2,6 +2,7 @@
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import ChapterNav from './components/ChapterNav.vue'
+import PwaInstall from './components/PwaInstall.vue'
 
 const { Layout } = DefaultTheme
 
@@ -49,6 +50,8 @@ onBeforeUnmount(() => {
       <ChapterNav placement="inline" />
     </template>
   </Layout>
+
+  <PwaInstall />
 
   <Teleport to="body">
     <div

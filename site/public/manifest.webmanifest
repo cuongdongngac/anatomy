@@ -1,0 +1,33 @@
+{
+  "name": "Giải Phẫu Người — Đại học Y Hà Nội",
+  "short_name": "Giải Phẫu",
+  "description": "Giáo trình Giải phẫu Người — Bộ môn Giải phẫu, Trường Đại học Y Hà Nội (NXB Y học, 2006). Đọc offline trên điện thoại.",
+  "lang": "vi-VN",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0f62fe",
+  "categories": ["education", "books", "medical"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
