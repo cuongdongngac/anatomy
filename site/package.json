@@ -1,0 +1,17 @@
+{
+  "name": "giai-phau-nguoi-dhyhn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Giải Phẫu Người — Trường Đại học Y Hà Nội (Bộ môn Giải phẫu, NXB Y học 2006) — Sách HTML tĩnh VitePress",
+  "scripts": {
+    "dev": "vitepress dev .",
+    "build": "vitepress build .",
+    "preview": "vitepress preview .",
+    "sync-figs": "node ../_tools/sync-figs.mjs",
+    "check": "node ../_tools/sync-figs.mjs && vitepress build . && node ../_tools/check-site.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}

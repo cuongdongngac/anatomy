@@ -1,0 +1,13 @@
+node_modules/
+.npm-cache/
+.vitepress/cache/
+.vitepress/dist/
+_tools/img/
+_tools/imgtest/
+_tools/img-ch*/
+_tools/pages-ch*/
+_tools/sheets-ch*/
+_tools/draft.md
+_tools/ch*-raw.txt
+_tools/test-*.png
+*.pdf

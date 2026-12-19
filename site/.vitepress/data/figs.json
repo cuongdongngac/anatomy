@@ -1,0 +1,1640 @@
+{
+  "1": {
+    "id": "fig-1",
+    "src": "/figs/ch01/img-3.jpg",
+    "caption": "Hình 1. Các mặt phẳng của cơ thể và các từ định hướngChú thích hình: Mặt phẳng đứng ngang; Phía đầu (trên); Phía lưng (sau); Phía bụng (trước); Mặt phẳng nằm ngang; Mặt cắt ngang; Tư thế ngửa; Tư thế sấp; Mặt phẳng đứng dọc; Phía gần (gần gốc chi); Phía đuôi (dưới); Phía xa (xa gốc chi); Mặt phẳng đứng dọc giữa.",
+    "page": "/ch01/nhap-mon-giai-phau-hoc"
+  },
+  "ch01.img5": {
+    "id": "fig-ch01-img5",
+    "src": "/figs/ch01/img-5.jpg",
+    "caption": "Cấu trúc xương dàiChú thích hình: Sụn khớp (sụn trong); Xương đặc; Màng ngoài xương; Ổ tuỷ; Sụn đầu xương; Xương xốp.",
+    "page": "/ch01/bai-01-he-xuong-khop"
+  },
+  "ch01.img6": {
+    "id": "fig-ch01-img6",
+    "src": "/figs/ch01/img-6.jpg",
+    "caption": "Cấu trúc xương dẹtChú thích hình: Sụn đầu xương; Mô xương đặc; Mô xương xốp.",
+    "page": "/ch01/bai-01-he-xuong-khop"
+  },
+  "1.2": {
+    "id": "fig-1-2",
+    "src": "/figs/ch01/fig-1-2.jpg",
+    "caption": "Hình 1.2. Cấu trúc của các loại xương",
+    "page": "/ch01/bai-01-he-xuong-khop"
+  },
+  "ch01.img8": {
+    "id": "fig-ch01-img8",
+    "src": "/figs/ch01/img-8.jpg",
+    "caption": "",
+    "page": "/ch01/bai-01-he-xuong-khop"
+  },
+  "1.3": {
+    "id": "fig-1-3",
+    "src": "/figs/ch01/img-9.jpg",
+    "caption": "Hình 1.3. Các loại khớp sợi. a. Khớp chằng chày-mác; b. Đường khớp ở sọ; c. Khớp răng-huyệt răng",
+    "page": "/ch01/bai-01-he-xuong-khop"
+  },
+  "1.4": {
+    "id": "fig-1-4",
+    "src": "/figs/ch01/fig-1-4.jpg",
+    "caption": "Hình 1.4. Sơ đồ cấu tạo khớp hoạt dịch",
+    "page": "/ch01/bai-01-he-xuong-khop"
+  },
+  "1.5": {
+    "id": "fig-1-5",
+    "src": "/figs/ch01/img-11.jpg",
+    "caption": "Hình 1.5. Các loại khớp hoạt dịcha, b. Khớp chỏm cầu; c. Khớp bản lề; d. Khớp phẳng; e. Khớp trục; f, g. Khớp lồi cầu; h. Khớp yên.",
+    "page": "/ch01/bai-01-he-xuong-khop"
+  },
+  "2.1": {
+    "id": "fig-2-1",
+    "src": "/figs/ch01/fig-2-1.jpg",
+    "caption": "Hình 2.1. a. Một sợi cơ xương; b. Một bó sợi cơ xương và mô liên kết đi kèmChú thích hình: Các nhân.",
+    "page": "/ch01/bai-02-he-co-dau"
+  },
+  "2.2": {
+    "id": "fig-2-2",
+    "src": "/figs/ch01/fig-2-2.jpg",
+    "caption": "Hình 2.2. Mô cơ trơn",
+    "page": "/ch01/bai-02-he-co-dau"
+  },
+  "2.3": {
+    "id": "fig-2-3",
+    "src": "/figs/ch01/fig-2-3.jpg",
+    "caption": "Hình 2.3. Mô cơ tim",
+    "page": "/ch01/bai-02-he-co-dau"
+  },
+  "2.4": {
+    "id": "fig-2-4",
+    "src": "/figs/ch01/fig-2-4.jpg",
+    "caption": "Hình 2.4. Các kiểu cấu trúc của cơ xươnga, f. Cơ với các bó sợi song song; b, g. Cơ hình quạt; c. Cơ hình lông vũ đơn; d. Cơ hình lông vũ kép; e. Cơ hình thoi.",
+    "page": "/ch01/bai-02-he-co-dau"
+  },
+  "2.5": {
+    "id": "fig-2-5",
+    "src": "/figs/ch01/img-16.jpg",
+    "caption": "Hình 2.5. Các cơ bám da đầuChú thích hình: Cân trên sọ; Bụng trán cơ chẩm-trán; Cơ tai trên; Cơ tai trước; Bụng chẩm cơ chẩm-trán; Cơ tai sau.",
+    "page": "/ch01/bai-02-he-co-dau"
+  },
+  "2.6": {
+    "id": "fig-2-6",
+    "src": "/figs/ch01/img-17.jpg",
+    "caption": "Hình 2.6. Các cơ bám da cổ và mặt",
+    "page": "/ch01/bai-02-he-co-dau"
+  },
+  "2.7": {
+    "id": "fig-2-7",
+    "src": "/figs/ch01/img-18.jpg",
+    "caption": "Hình 2.7. Cơ cắn (a) và cơ thái dương (b)",
+    "page": "/ch01/bai-02-he-co-dau"
+  },
+  "2.8": {
+    "id": "fig-2-8",
+    "src": "/figs/ch01/img-20.jpg",
+    "caption": "Hình 2.8. Các cơ chân bướm trong và ngoàiChú thích hình: Cơ chân bướm ngoài; Đầu trên; Mảnh ngoài mỏm chân bướm.",
+    "page": "/ch01/bai-02-he-co-dau"
+  },
+  "3.1": {
+    "id": "fig-3-1",
+    "src": "/figs/ch01/fig-3-1.jpg",
+    "caption": "Hình 3.1. Các cơ trên móng và dưới móngChú thích hình: Xương hàm dưới.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "3.2": {
+    "id": "fig-3-2",
+    "src": "/figs/ch01/fig-3-2.jpg",
+    "caption": "Hình 3.2. Các cơ nội tại của lưngChú thích hình: Cơ thẳng đầu sau bé; Cơ thẳng đầu sau lớn; Cơ chéo đầu dưới; Cơ bán gai đầu; Cơ gối cổ; Cơ dài đầu; Cơ dài cổ; Các cơ chậu-sườn cổ và ngực; Cơ chậu-sườn ngực; N VI; Cơ gai ngực; Cơ dài ngực; Khối cơ dựng sống; Cơ chéo đầu trên; Cơ chậu-sườn cổ; Cơ bán gai ngực; Cơ nhiều chân; Cơ gối đầu; Cơ bán gai cổ; Cơ chậu-sườn thắt lưng.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "3.3": {
+    "id": "fig-3-3",
+    "src": "/figs/ch01/fig-3-3.jpg",
+    "caption": "Hình 3.3. Các cơ răng sau",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "3.4": {
+    "id": "fig-3-4",
+    "src": "/figs/ch01/img-24.jpg",
+    "caption": "Hình 3.4. Các cơ gian sườn — Đầu trước khoang gian sườn nhìn ngoài (a) và nhìn trong (b)Chú thích hình: Cơ gian sườn ngoài; Cơ gian sườn trong; Các nhánh gian sườn trước.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "ch01.img26": {
+    "id": "fig-ch01-img26",
+    "src": "/figs/ch01/img-26.jpg",
+    "caption": "Hình 3.4 (tiếp). Đầu sau khoang gian sườn nhìn ngoài (c)Chú thích hình: Mỏm ngang; Cơ gian sườn ngoài; Cơ bán gai.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "ch01.img27": {
+    "id": "fig-ch01-img27",
+    "src": "/figs/ch01/img-27.jpg",
+    "caption": "Hình 3.4 (tiếp). Đầu sau khoang gian sườn nhìn trong (d)Chú thích hình: Dây chằng ngang sườn trên; Mỏm ngang; Bó mạch thần kinh gian sườn; Cơ gian sườn trong; Cơ gian sườn ngoài; Cơ dưới sườn; Cơ gian sườn trong cùng.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "3.5": {
+    "id": "fig-3-5",
+    "src": "/figs/ch01/img-28.jpg",
+    "caption": "Hình 3.5. Các cơ thành bụng trước-bênChú thích hình: Cơ ngực lớn; Cơ chéo bụng ngoài; Mặt cắt của lá trước bao cơ thẳng bụng; Cơ thẳng bụng; Đường gân ngang; Động mạch thượng vị trên; Cơ ngang bụng; Lá sau bao cơ thẳng bụng; Cơ chéo bụng trong; Đường cung; Mạc ngang; Động mạch thượng vị dưới; Cơ tháp.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "3.6": {
+    "id": "fig-3-6",
+    "src": "/figs/ch01/img-29.jpg",
+    "caption": "Hình 3.6. Các cơ thành bụng sauChú thích hình: Cơ hoành; Cơ vuông thắt lưng; Cơ thắt lưng lớn; Cân và cơ ngang bụng; Cơ chậu.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "3.7": {
+    "id": "fig-3-7",
+    "src": "/figs/ch01/fig-3-7.jpg",
+    "caption": "Hình 3.7. Cơ hoành",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "3.8": {
+    "id": "fig-3-8",
+    "src": "/figs/ch01/img-31.png",
+    "caption": "Hình 3.8. Các cơ hoành chậu hông namChú thích hình: Cơ hình quả lê; Cơ ngồi-cụt; Gai ngồi; Cơ bịt trong; Cung gân cơ nâng hậu môn; Cơ nâng hậu môn; Ống hậu môn; Niệu đạo.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "ch01.img32": {
+    "id": "fig-ch01-img32",
+    "src": "/figs/ch01/img-32.jpg",
+    "caption": "Hình 3.8 (tiếp). Các cơ hoành chậu hông namChú thích hình: Ống hậu môn; Thể hậu môn-cụt; Cơ ngồi-cụt; Thể đáy chậu; Cơ mu-trực tràng; Cơ mu-cụt; Cơ chậu-cụt; Niệu đạo; Cơ mu-cụt và phần nâng tuyến tiền liệt; Cung gân cơ nâng hậu môn; Cơ bịt trong; Ụ nhô xương cùng.",
+    "page": "/ch01/bai-03-co-mac-co-than"
+  },
+  "4A.1": {
+    "id": "fig-4A-1",
+    "src": "/figs/ch01/fig-4A.jpg",
+    "caption": "Hình 4A.1. Các mốc bề mặt và các vùng của thành bụng trướcChú thích hình: Chỗ nối mỏm mũi kiếm-ức; Mặt phẳng qua môn vị; Mặt phẳng dưới sườn; Đường giữa; Mặt phẳng gian củ; Đường bán nguyệt; Điểm giữa bẹn; Đường thẳng đứng phải; Củ mào chậu; Gai chậu trước trên; Lỗ bẹn nông; Củ mu; Mỏm mũi kiếm; Góc dưới ức; Bờ (cung) sườn; Đỉnh sụn sườn IX; Vùng thượng vị; Vùng hạ sườn phải; Vùng hạ sườn trái; Vùng rốn; Vùng thắt lưng phải; Vùng thắt lưng trái; Vùng hố chậu phải; Vùng hố chậu trái; Vùng hạ vị; Mặt phẳng bên phải.",
+    "page": "/ch01/bai-04a-thanh-nguc-bung-ong-ben"
+  },
+  "4A": {
+    "id": "fig-4A-1",
+    "src": "/figs/ch01/fig-4A.jpg",
+    "caption": "Hình 4A.1. Các mốc bề mặt và các vùng của thành bụng trướcChú thích hình: Chỗ nối mỏm mũi kiếm-ức; Mặt phẳng qua môn vị; Mặt phẳng dưới sườn; Đường giữa; Mặt phẳng gian củ; Đường bán nguyệt; Điểm giữa bẹn; Đường thẳng đứng phải; Củ mào chậu; Gai chậu trước trên; Lỗ bẹn nông; Củ mu; Mỏm mũi kiếm; Góc dưới ức; Bờ (cung) sườn; Đỉnh sụn sườn IX; Vùng thượng vị; Vùng hạ sườn phải; Vùng hạ sườn trái; Vùng rốn; Vùng thắt lưng phải; Vùng thắt lưng trái; Vùng hố chậu phải; Vùng hố chậu trái; Vùng hạ vị; Mặt phẳng bên phải.",
+    "page": "/ch01/bai-04a-thanh-nguc-bung-ong-ben"
+  },
+  "4A.2": {
+    "id": "fig-4A-2",
+    "src": "/figs/ch01/fig-4A-2.jpg",
+    "caption": "Hình 4A.2. Lỗ bẹn nông",
+    "page": "/ch01/bai-04a-thanh-nguc-bung-ong-ben"
+  },
+  "4A.3": {
+    "id": "fig-4A-3",
+    "src": "/figs/ch01/img-36.jpg",
+    "caption": "Hình 4A.3. Vùng ống bẹn ở sâu dưới cơ chéo bụng trong, mạc tinh trong (từ mạc ngang) bị cắt ở lỗ bẹn sâu",
+    "page": "/ch01/bai-04a-thanh-nguc-bung-ong-ben"
+  },
+  "4A.4": {
+    "id": "fig-4A-4",
+    "src": "/figs/ch01/img-37.jpg",
+    "caption": "Hình 4A.4. Thiết đồ nằm ngang qua trục ống bẹnChú thích hình: Nếp rốn trong; Nếp rốn giữa; Nếp rốn ngoài; Cơ thẳng bụng; Liềm bẹn; Cơ ngang bụng; Cơ chéo bụng trong; Cơ chéo bụng ngoài; Tinh hoàn; Phúc mạc và mô ngoài phúc mạc; Mạc ngang; Da và tấm dưới da; Di tích mỏm bọc tinh hoàn; Mạc tinh trong; Mạc cơ bìu và cơ bìu; Mạc tinh ngoài.",
+    "page": "/ch01/bai-04a-thanh-nguc-bung-ong-ben"
+  },
+  "ch01.img38": {
+    "id": "fig-ch01-img38",
+    "src": "/figs/ch01/img-38.jpg",
+    "caption": "Hình 4B.1 (A). Các cơ của khoang đáy chậu nông ở nữChú thích hình: Thân và mũ âm vật; Thể đáy chậu; Cơ ngồi - hang; Cơ hành xốp; Lá dưới mạc hoành niệu dục; Cơ ngang đáy chậu nông; Mạc cơ bịt trong; Cơ thắt hậu môn ngoài; Cơ nâng hậu môn; Cơ mông lớn.",
+    "page": "/ch01/bai-04b-day-chau"
+  },
+  "4B": {
+    "id": "fig-ch01-img38",
+    "src": "/figs/ch01/img-38.jpg",
+    "caption": "Hình 4B.1 (A). Các cơ của khoang đáy chậu nông ở nữChú thích hình: Thân và mũ âm vật; Thể đáy chậu; Cơ ngồi - hang; Cơ hành xốp; Lá dưới mạc hoành niệu dục; Cơ ngang đáy chậu nông; Mạc cơ bịt trong; Cơ thắt hậu môn ngoài; Cơ nâng hậu môn; Cơ mông lớn.",
+    "page": "/ch01/bai-04b-day-chau"
+  },
+  "4B.1": {
+    "id": "fig-4B-1",
+    "src": "/figs/ch01/img-40.jpg",
+    "caption": "Hình 4B.1. Các cơ của khoang đáy chậu nông. A. ở nữ; B. ở namChú thích hình: Vật hang; Vật xốp; Mạc đùi; Cơ hành xốp; Cơ ngồi hang; Lá dưới mạc hoành niệu dục; Thể đáy chậu; Các cơ nâng hậu môn và thắt hậu môn ngoài; Cơ ngang đáy chậu nông.",
+    "page": "/ch01/bai-04b-day-chau"
+  },
+  "4B.2": {
+    "id": "fig-4B-2",
+    "src": "/figs/ch01/img-41.jpg",
+    "caption": "Hình 4B.2. Các lớp và các khoang của đáy chậu trên thiết đồ đứng dọc (ở nam)",
+    "page": "/ch01/bai-04b-day-chau"
+  },
+  "ch01.img42": {
+    "id": "fig-ch01-img42",
+    "src": "/figs/ch01/img-42.jpg",
+    "caption": "Hình 4B.2 (tiếp). Các lớp và các khoang của đáy chậu trên thiết đồ đứng dọc (ở nữ)Chú thích hình: Cơ nâng hậu môn; Hố ngồi-hậu môn; Màng đáy chậu và các cơ đáy chậu sâu; Hai lớp của tấm dưới da thành bụng; Hai lớp của tấm dưới da đáy chậu; Túi đáy chậu dưới da.",
+    "page": "/ch01/bai-04b-day-chau"
+  },
+  "4B.3": {
+    "id": "fig-4B-3",
+    "src": "/figs/ch01/img-43.jpg",
+    "caption": "Hình 4B.3. Các lớp và các khoang của đáy chậu trên thiết đồ đứng ngangChú thích hình: Túi đáy chậu dưới da; Lớp màng của tấm dưới da đáy chậu.",
+    "page": "/ch01/bai-04b-day-chau"
+  },
+  "4B.3b": {
+    "id": "fig-4B-3b",
+    "src": "/figs/ch01/fig-4B.jpg",
+    "caption": "Hình 4B.3 (tiếp). Các lớp và các khoang của đáy chậu trên thiết đồ đứng ngang (qua dương vật và bìu)",
+    "page": "/ch01/bai-04b-day-chau"
+  },
+  "4B.4": {
+    "id": "fig-4B-4",
+    "src": "/figs/ch01/fig-4B-2.jpg",
+    "caption": "Hình 4B.4. Thiết đồ đứng ngang qua hố ngồi - hậu môn",
+    "page": "/ch01/bai-04b-day-chau"
+  },
+  "ch01.img4": {
+    "id": "fig-ch01-img4",
+    "src": "/figs/ch01/img-4.png",
+    "caption": "Bộ xương ngườiChú thích hình: Xương sọ; Xương bánh chè; Xương chày; Xương mác; Khối xương cổ chân; Các xương đốt bàn chân; Các xương đốt ngón chân.",
+    "page": "/ch01/nhap-mon-giai-phau-hoc"
+  },
+  "5.1": {
+    "id": "fig-5-1",
+    "src": "/figs/ch02/fig-5-1.jpg",
+    "caption": "Hình 5.1. Cơ ngực lớnChú thích hình: Cơ thang; Cơ delta; Cơ ngực lớn.",
+    "page": "/ch02/bai-05-co-nach-canh-tay"
+  },
+  "5.2": {
+    "id": "fig-5-2",
+    "src": "/figs/ch02/img-47.jpg",
+    "caption": "Hình 5.2. Các cơ trên các thành của náchChú thích hình: Thần kinh ngực ngoài; Cơ ngực lớn; Cơ quạ - cánh tay; Cơ nhị đầu; Thần kinh ngực trong; Cơ ngực bé; Đầu dài cơ tam đầu; Cơ lưng rộng; Cơ răng trước và thần kinh ngực dài; Cơ delta; Cơ dưới đòn; Cơ dưới vai; Cơ tròn lớn.",
+    "page": "/ch02/bai-05-co-nach-canh-tay"
+  },
+  "5.3": {
+    "id": "fig-5-3",
+    "src": "/figs/ch02/fig-5-3.jpg",
+    "caption": "Hình 5.3. Các cơ vùng bả vai và lưng",
+    "page": "/ch02/bai-05-co-nach-canh-tay"
+  },
+  "5.4": {
+    "id": "fig-5-4",
+    "src": "/figs/ch02/img-49.jpg",
+    "caption": "Hình 5.4. Các cơ trong ngăn trước của cánh tay (A. Lớp nông; B. Lớp sâu)Chú thích hình: Cơ quạ - cánh tay; Cơ cánh tay; Gân cơ nhị đầu (đã cắt); Đầu ngắn cơ nhị đầu (đã cắt); Đầu dài cơ nhị đầu (đã cắt); Thần kinh cơ bì.",
+    "page": "/ch02/bai-05-co-nach-canh-tay"
+  },
+  "5.5": {
+    "id": "fig-5-5",
+    "src": "/figs/ch02/fig-5-5.jpg",
+    "caption": "Hình 5.5. Cơ tam đầu (ngăn cánh tay sau)",
+    "page": "/ch02/bai-05-co-nach-canh-tay"
+  },
+  "6.1": {
+    "id": "fig-6-1",
+    "src": "/figs/ch02/img-52.jpg",
+    "caption": "Hình 6.1. Ngăn cẳng tay trước (A. Lớp nông; B. Lớp sâu)Chú thích hình: Thần kinh giữa; Cơ sấp tròn; Cơ cánh tay quay; Cơ duỗi cổ tay quay dài; Cơ gấp cổ tay quay; Cơ gan tay dài; Cơ gấp cổ tay trụ; Hãm gân gấp; Cân gan tay; Cơ ngửa; Cơ gấp ngón cái dài; Thần kinh trụ; Cơ sấp vuông; Cơ gấp các ngón sâu; Cơ gấp các ngón nông.",
+    "page": "/ch02/bai-06-co-cang-tay-ban-tay"
+  },
+  "6.2": {
+    "id": "fig-6-2",
+    "src": "/figs/ch02/img-54.jpg",
+    "caption": "Hình 6.2A. Các cơ trong ngăn mạc cẳng tay sau — A. Lớp nôngChú thích hình: Thần kinh quay; Cơ cánh tay quay; Cơ khuỷu; Cơ gấp cổ tay trụ; Cơ duỗi cổ tay trụ; Cơ duỗi cổ tay quay dài; Cơ duỗi cổ tay quay ngắn; Cơ duỗi ngón út; Cơ duỗi các ngón.",
+    "page": "/ch02/bai-06-co-cang-tay-ban-tay"
+  },
+  "6.2A": {
+    "id": "fig-6-2",
+    "src": "/figs/ch02/img-54.jpg",
+    "caption": "Hình 6.2A. Các cơ trong ngăn mạc cẳng tay sau — A. Lớp nôngChú thích hình: Thần kinh quay; Cơ cánh tay quay; Cơ khuỷu; Cơ gấp cổ tay trụ; Cơ duỗi cổ tay trụ; Cơ duỗi cổ tay quay dài; Cơ duỗi cổ tay quay ngắn; Cơ duỗi ngón út; Cơ duỗi các ngón.",
+    "page": "/ch02/bai-06-co-cang-tay-ban-tay"
+  },
+  "6.2b": {
+    "id": "fig-6-2b",
+    "src": "/figs/ch02/img-55.jpg",
+    "caption": "Hình 6.2B. Các cơ trong ngăn mạc cẳng tay sau — B. Lớp sâuChú thích hình: Cơ ngửa; Nhánh sâu thần kinh quay; Cơ giạng ngón cái dài; Cơ duỗi ngón cái ngắn; Cơ duỗi ngón cái dài; Cơ duỗi ngón trỏ; Hãm gân duỗi; Xương trụ.",
+    "page": "/ch02/bai-06-co-cang-tay-ban-tay"
+  },
+  "6.2B": {
+    "id": "fig-6-2b",
+    "src": "/figs/ch02/img-55.jpg",
+    "caption": "Hình 6.2B. Các cơ trong ngăn mạc cẳng tay sau — B. Lớp sâuChú thích hình: Cơ ngửa; Nhánh sâu thần kinh quay; Cơ giạng ngón cái dài; Cơ duỗi ngón cái ngắn; Cơ duỗi ngón cái dài; Cơ duỗi ngón trỏ; Hãm gân duỗi; Xương trụ.",
+    "page": "/ch02/bai-06-co-cang-tay-ban-tay"
+  },
+  "6.3": {
+    "id": "fig-6-3",
+    "src": "/figs/ch02/img-56.jpg",
+    "caption": "Hình 6.3. Các cơ vùng gan tayChú thích hình: Cơ giạng ngón út; Cơ gấp ngón út; Cơ đối chiếu ngón út; Bao gân cơ gấp ngón cái dài; Các bao xơ hoạt dịch ngón tay; Các cơ giun; Cơ khép ngón cái; Nhánh mô cái của thần kinh giữa; Cơ gấp ngón cái ngắn; Cơ giạng ngón cái ngắn; Cơ đối chiếu ngón cái; Nhánh sâu thần kinh trụ; Bao gân chung cho các cơ gấp nông và sâu.",
+    "page": "/ch02/bai-06-co-cang-tay-ban-tay"
+  },
+  "7.1": {
+    "id": "fig-7-1",
+    "src": "/figs/ch02/img-57.jpg",
+    "caption": "Hình 7.1. Các cơ vùng môngChú thích hình: Cơ mông nhỡ; Cơ mông bé; Cơ mông lớn; Các cơ khép; Thần kinh ngồi; Các cơ đùi sau; Mào chậu; Dải chậu - chày; Thần kinh mông trên; Cơ hình quả lê; Thần kinh mông dưới; Thần kinh thẹn; Cơ bịt trong và các cơ sinh đôi; Cơ bịt ngoài; Cơ vuông đùi; Củ ngồi.",
+    "page": "/ch02/bai-07-co-mong-dui"
+  },
+  "7.3": {
+    "id": "fig-7-3",
+    "src": "/figs/ch02/img-58.jpg",
+    "caption": "Hình 7.3. Các cơ vùng đùi sauChú thích hình: Củ ngồi; Thần kinh ngồi; Cơ khép lớn; Cơ thon; Cơ bán gân; Đầu ngắn cơ nhị đầu; Đầu dài cơ nhị đầu; Cơ bán màng; Thần kinh chày; Thần kinh mác chung.",
+    "page": "/ch02/bai-07-co-mong-dui"
+  },
+  "8.1": {
+    "id": "fig-8-1",
+    "src": "/figs/ch02/img-59.jpg",
+    "caption": "Hình 8.1. Các cơ vùng cẳng chân trướcChú thích hình: Cơ mác dài; Cơ tam đầu; Cơ mác ngắn; Hãm gân duỗi trên; Hãm cơ mác dưới; Thần kinh mác chung; Thần kinh mác nông; Cơ duỗi các ngón chân ngắn; Gân cơ mác ba; Hãm cơ mác trên; Hãm gân duỗi dưới; Cơ chày trước; Cơ duỗi các ngón chân dài và cơ mác ba.",
+    "page": "/ch02/bai-08-co-cang-chan-ban-chan"
+  },
+  "8.2": {
+    "id": "fig-8-2",
+    "src": "/figs/ch02/img-60.jpg",
+    "caption": "Hình 8.2. Các cơ lớp nông vùng cẳng chân sauChú thích hình: Thần kinh ngồi; Thần kinh mác chung; Cơ bụng chân; Cơ mác dài; Cơ gấp các ngón chân dài; Cơ dép; Cơ mác ngắn; Hãm cơ mác trên.",
+    "page": "/ch02/bai-08-co-cang-chan-ban-chan"
+  },
+  "8.3": {
+    "id": "fig-8-3",
+    "src": "/figs/ch02/img-61.jpg",
+    "caption": "Hình 8.3. Các cơ lớp sâu vùng cẳng chân sauChú thích hình: Cơ khoeo; Đầu chày cơ dép; Cơ chày sau; Cơ gấp các ngón chân dài; Thần kinh chày; Cơ gấp ngón cái dài; Hãm gân gấp.",
+    "page": "/ch02/bai-08-co-cang-chan-ban-chan"
+  },
+  "8.5": {
+    "id": "fig-8-5",
+    "src": "/figs/ch02/img-62.jpg",
+    "caption": "Hình 8.5. Các cơ vùng gan chân (A. Lớp thứ ba; B. Lớp thứ tư)Chú thích hình: Dây chằng gan chân dài; Nhánh sâu thần kinh gan chân ngoài; Thần kinh gan chân trong; Thần kinh gan chân ngoài; Cơ khép ngón cái (đầu ngang, đầu chếch); Cơ gấp ngón út ngắn; Cơ gấp ngón cái ngắn; Gân cơ chày sau; Các cơ gian cốt gan chân; Nhánh nông thần kinh gan chân ngoài; Gân cơ mác dài; Các cơ gian cốt mu chân.",
+    "page": "/ch02/bai-08-co-cang-chan-ban-chan"
+  },
+  "9.1": {
+    "id": "fig-9-1",
+    "src": "/figs/ch03/img-66.jpg",
+    "caption": "Hình 9.1. Các động mạch của đầu và cổChú thích hình: Đ/m mắt; Đ/m thông sau; Đ/m não sau; Đ/m nền; Đ/m chẩm; Đ/m tai sau; Đ/m cảnh trong; Đ/m thái dương nông; Đ/m hàm trên; Đ/m răng dưới; Đ/m cảnh ngoài; Đ/m cổ sâu; Đ/m góc; Đ/m lưỡi; Đ/m mặt; Đ/m giáp trên; Đ/m đốt sống; Đ/m cổ lên; Đ/m cổ ngang; Đ/m trên vai; Đ/m dưới đòn; Thân sườn-cổ; Thân giáp-cổ; Đ/m cảnh chung; Đ/m giáp dưới; Thân cánh tay-đầu; Đ/m ngực trong.",
+    "page": "/ch03/bai-09-dong-mach-duoi-don-canh"
+  },
+  "9.2": {
+    "id": "fig-9-2",
+    "src": "/figs/ch03/img-67.png",
+    "caption": "Hình 9.2. Thiết đồ đứng ngang qua xoang tĩnh mạch hangChú thích hình: Tk vận nhãn (III); Tk ròng rọc (IV); Tk mắt (V1); Tk hàm trên (V2); Tk sọ VI; Tk ống chân bướm; Đ/m cảnh trong; Xoang t/m hang; Tuyến yên; Thành ngoài xoang hang; Chẽ màng cứng; Phần nông xoang hang.",
+    "page": "/ch03/bai-09-dong-mach-duoi-don-canh"
+  },
+  "9.3": {
+    "id": "fig-9-3",
+    "src": "/figs/ch03/img-68.jpg",
+    "caption": "Hình 9.3. Vòng nối của động mạch dưới đònChú thích hình: Đ/m não giữa; Đ/m mắt; Đ/m cảnh trong phải; Đ/m mặt; Đ/m chẩm; Đ/m lưỡi; Đ/m cổ sâu; Đ/m giáp trên; Đ/m giáp dưới; Đ/m vai sau; Thân giáp-cổ; Đ/m trên vai; Đ/m đốt sống; Đ/m dưới đòn phải; Đ/m nách; Đ/m thượng vị dưới; Đ/m chậu chung; Đ/m chậu trong; Đ/m chậu ngoài; Đ/m ngực ngoài; Đ/m dưới vai; Đ/m nền; Đ/m não sau; Đ/m thông sau; Đ/m não trước; Đ/m cảnh trong trái; Đ/m cảnh ngoài trái; Đ/m cảnh chung trái; Đ/m dưới đòn trái; Cung đ/m chủ; Đ/m ngực trong; Đ/m chủ ngực; Các đ/m gian sườn; Đ/m chủ bụng.",
+    "page": "/ch03/bai-09-dong-mach-duoi-don-canh"
+  },
+  "9.4": {
+    "id": "fig-9-4",
+    "src": "/figs/ch03/img-69.jpg",
+    "caption": "Hình 9.4. Các động mạch ở nền nãoChú thích hình: Đ/m đốt sống; Đ/m não giữa; Đ/m tiểu não trên; Đ/m cựa; Đ/m tủy sống trước; Đ/m thông sau; Đ/m não sau; Đ/m thông trước; Đ/m não trước; Đ/m cảnh trong; Đ/m thái dương-chẩm sau; Đ/m nền; Đ/m thái dương-chẩm trước; Đ/m tiểu não dưới-trước; Đ/m tiểu não dưới-sau.",
+    "page": "/ch03/bai-09-dong-mach-duoi-don-canh"
+  },
+  "10.1": {
+    "id": "fig-10-1",
+    "src": "/figs/ch03/img-70.jpg",
+    "caption": "Hình 10.1. Các tĩnh mạch nông của đầu cổChú thích hình: T/m chẩm; T/m tai sau; T/m sau hàm dưới; T/m mặt; Tk XI; T/m cảnh trước; T/m trên vai; T/m ngang cổ; Cơ vai-móng; T/m thái dương nông; T/m hàm trên; T/m trên ổ mắt; T/m trên ròng rọc; T/m cảnh ngoài; Nhánh nối.",
+    "page": "/ch03/bai-10-tinh-mach-tk-dau-co"
+  },
+  "10.2": {
+    "id": "fig-10-2",
+    "src": "/figs/ch03/img-71.jpg",
+    "caption": "Hình 10.2. Các xoang màng cứng trong mối liên quan với tĩnh mạch nãoChú thích hình: Xoang dọc trên; T/m nối trên; Xoang dọc dưới; T/m não trong; T/m não lớn; T/m nền; Xoang thẳng; T/m nối dưới; Xoang ngang; Xoang chẩm; Xoang sigma.",
+    "page": "/ch03/bai-10-tinh-mach-tk-dau-co"
+  },
+  "10.3": {
+    "id": "fig-10-3",
+    "src": "/figs/ch03/fig-10-3.jpg",
+    "caption": "Hình 10.3. Tĩnh mạch cảnh trong và tĩnh mạch cảnh ngoàiChú thích hình: T/m sau hàm dưới; Hành trên t/m cảnh; Xoang đá dưới; T/m cảnh trong; T/m hầu; T/m cảnh ngoài; T/m giáp trên; T/m cổ sâu; T/m giáp giữa; T/m đốt sống; T/m giáp dưới; Hành dưới t/m cảnh; T/m dưới đòn; Xoang sigma; T/m lồi cầu sau; T/m tai sau; T/m chẩm; T/m mặt; T/m lưỡi; T/m cánh tay-đầu phải; T/m cánh tay-đầu trái; Các dây tk sọ IX, X, XI.",
+    "page": "/ch03/bai-10-tinh-mach-tk-dau-co"
+  },
+  "10.4": {
+    "id": "fig-10-4",
+    "src": "/figs/ch03/img-73.jpg",
+    "caption": "Hình 10.4. Sơ đồ đám rối cổ. Thần kinh hạ thiệt được vẽ bằng nét đứt và các nhánh cơ bằng các đường đen đậmChú thích hình: CII, CIII, CV; Tk chẩm nhỏ; Tk tai lớn; Tk ngang cổ; Các tk trên đòn; Quai cổ; Rễ trên quai cổ; Rễ dưới quai cổ; Tk hoành; Nhánh tới cơ cằm-móng; Nhánh tới cơ giáp-móng; Nhánh tới cơ ức-đòn-chũm; Nhánh nối với tk X; Các nhánh tới cơ thang; Cơ bậc thang giữa.",
+    "page": "/ch03/bai-10-tinh-mach-tk-dau-co"
+  },
+  "11.1": {
+    "id": "fig-11-1",
+    "src": "/figs/ch03/img-74.jpg",
+    "caption": "Hình 11.1. Động mạch chi trênChú thích hình: Thân giáp-cổ; Đ/m dưới đòn; Đ/m vai sau; Đ/m trên vai; Đ/m nách; Đ/m ngực trên; Đ/m ngực-cùng vai; Đ/m ngực trong; Đ/m ngực ngoài; Đ/m dưới vai; Các nhánh gian sườn trước; Đ/m mũ cánh tay sau; Đ/m mũ cánh tay trước; Nhánh cơ delta; Đ/m cánh tay; Đ/m nuôi xương cánh tay; Đ/m cánh tay sâu; Đ/m bên trụ trên; Đ/m bên trụ dưới; Đ/m bên giữa; Đ/m bên quay; Đ/m quặt ngược trụ; Đ/m quặt ngược trụ trước; Đ/m quặt ngược trụ sau; Đ/m gian cốt chung; Đ/m gian cốt sau; Đ/m gian cốt trước; Đ/m quay; Đ/m trụ; Nhánh gan cổ tay quay; Nhánh gan cổ tay trụ; Mỏm trâm quay; Nhánh gan tay nông; Nhánh gan tay sâu; Cung đ/m gan tay sâu; Cung đ/m gan tay nông; Đ/m chính ngón cái; Đ/m quay ngón trỏ; Các đ/m gan đốt bàn tay; Các đ/m gan ngón tay chung; Các đ/m gan ngón tay riêng.",
+    "page": "/ch03/bai-11-mach-mau-cac-chi"
+  },
+  "11.2": {
+    "id": "fig-11-2",
+    "src": "/figs/ch03/img-75.png",
+    "caption": "Hình 11.2. Tĩnh mạch nông chi trên (dạng thường gặp và dạng chữ M)Chú thích hình: T/m đầu; T/m nền; T/m giữa nền; T/m giữa đầu; T/m giữa khuỷu; T/m giữa cẳng tay.",
+    "page": "/ch03/bai-11-mach-mau-cac-chi"
+  },
+  "11.3": {
+    "id": "fig-11-3",
+    "src": "/figs/ch03/fig-11-3.jpg",
+    "caption": "Hình 11.3. Các động mạch chi dưới (nhìn sau)Chú thích hình: Đ/m mông trên; Đ/m mông dưới; Nhánh ngang của đ/m mũ đùi; Đ/m mũ đùi ngoài; Đ/m mũ đùi trong; Đ/m đùi sâu; Đ/m đùi; Các đ/m xuyên; Lỗ gân cơ khép; Đ/m gối trên-ngoài; Đ/m gối trên-trong; Đ/m gối dưới-ngoài; Đ/m gối dưới-trong; Đ/m chày trước; Đ/m mác; Đ/m chày sau; Nhánh xuyên; Củ gót; Nhánh gót trong; Nhánh gót ngoài; Nhánh thông; Đ/m gan chân ngoài; Đ/m gan chân trong; Nhánh gan chân sâu của đ/m mu chân; Cung gan chân sâu; Đ/m gan đốt bàn chân; Đ/m gan ngón chân riêng.",
+    "page": "/ch03/bai-11-mach-mau-cac-chi"
+  },
+  "11.4": {
+    "id": "fig-11-4",
+    "src": "/figs/ch03/img-78.jpg",
+    "caption": "Hình 11.4. Các động mạch chi dưới (nhìn trước)Chú thích hình: Đ/m chủ bụng; Đ/m chậu chung; Đ/m chậu trong; Đ/m chậu ngoài; Đ/m thượng vị dưới; Đ/m mũ chậu sâu; Đ/m thượng vị nông; Đ/m mũ chậu nông; Đ/m thẹn ngoài; Đ/m bịt; Đ/m đùi; Đ/m đùi sâu; Đ/m mũ đùi ngoài; Đ/m mũ đùi trong; Nhánh xuống của đ/m mũ đùi ngoài; Các đ/m xuyên; Đ/m gối xuống; Đ/m khoeo; Đ/m gối trên-trong; Đ/m gối trên-ngoài; Đ/m gối dưới-ngoài; Đ/m gối dưới-trong; Đ/m quặt ngược chày trước; Đ/m chày trước; Nhánh xuyên đ/m mác; Đ/m mắt cá trước-ngoài; Đ/m mắt cá trước-trong; Đ/m mu chân; Đ/m cổ chân ngoài; Đ/m cổ chân trong; Đ/m cung; Các đ/m mu đốt bàn chân; Đ/m mu đốt bàn chân I; Đ/m gan chân sâu; Đ/m mu ngón chân.",
+    "page": "/ch03/bai-11-mach-mau-cac-chi"
+  },
+  "11.5": {
+    "id": "fig-11-5",
+    "src": "/figs/ch03/img-79.jpg",
+    "caption": "Hình 11.5. Các nhánh của động mạch chậu trongChú thích hình: Đ/m chậu-thắt lưng; Cơ thắt lưng-chậu; Đ/m và t/m chậu ngoài; Đ/m rốn; Đ/m bàng quang trên; Đ/m bịt; Đ/m cùng bên; Đ/m mông trên; Đ/m mông dưới; Đ/m thẹn trong; Đ/m ống dẫn tinh; Đ/m bàng quang dưới; Đ/m trực tràng giữa.",
+    "page": "/ch03/bai-11-mach-mau-cac-chi"
+  },
+  "11.6": {
+    "id": "fig-11-6",
+    "src": "/figs/ch03/img-80.jpg",
+    "caption": "Hình 11.6. Hệ tĩnh mạch nông chi dướiChú thích hình: T/m khoeo; T/m hiển bé; Mắt cá ngoài.",
+    "page": "/ch03/bai-11-mach-mau-cac-chi"
+  },
+  "12.1": {
+    "id": "fig-12-1",
+    "src": "/figs/ch03/img-81.jpg",
+    "caption": "Hình 12.1. Sơ đồ cấu tạo đám rối thần kinh cánh tayChú thích hình: Nhánh trước tk sống C V; Nhánh trước tk sống C VI; Nhánh trước tk sống C VII; Nhánh trước tk sống C VIII; Nhánh trước tk sống N I; Tk lưng vai; Tk trên vai; Tk dưới đòn; Tk ngực dài; Tk ngực ngoài; Tk ngực trong; Các tk dưới vai và tk ngực-lưng; Tk gian sườn I; Tk cơ-bì; Tk giữa; Tk trụ; Tk quay; Tk nách; Tk bì cánh tay trong; Tk bì cẳng tay trong.",
+    "page": "/ch03/bai-12-than-kinh-chi-tren"
+  },
+  "12.2": {
+    "id": "fig-12-2",
+    "src": "/figs/ch03/img-82.png",
+    "caption": "Hình 12.2. Chi phối của thần kinh giữaChú thích hình: Bó ngoài; Bó sau; Bó trong; Tk giữa; Cơ sấp tròn; Cơ gấp cổ tay quay; Cơ gan tay dài; Cơ gấp các ngón nông; Cơ gấp ngón cái dài; Hai bó ngoài cơ gấp các ngón sâu; Cơ sấp vuông; Cơ giạng ngón cái ngắn; Cơ đối chiếu ngón cái; Đầu nông cơ gấp ngón cái ngắn; Các cơ giun I và II.",
+    "page": "/ch03/bai-12-than-kinh-chi-tren"
+  },
+  "12.3": {
+    "id": "fig-12-3",
+    "src": "/figs/ch03/fig-12-3.jpg",
+    "caption": "Hình 12.3. Chi phối của thần kinh trụ",
+    "page": "/ch03/bai-12-than-kinh-chi-tren"
+  },
+  "12.4": {
+    "id": "fig-12-4",
+    "src": "/figs/ch03/img-85.png",
+    "caption": "Hình 12.4. Chi phối của thần kinh quay và thần kinh náchChú thích hình: Bó ngoài; Bó sau; Bó trong; Tk nách; Cơ delta; Cơ tròn bé; Tk bì cánh tay trên-ngoài; Tk quay; Nhánh nông tk quay; Tk bì cánh tay dưới-ngoài; Tk bì cánh tay sau; Đầu dài cơ tam đầu; Đầu ngoài cơ tam đầu; Đầu trong cơ tam đầu; Cơ khuỷu; Cơ cánh tay-quay; Cơ duỗi cổ tay quay dài; Cơ duỗi cổ tay quay ngắn; Cơ ngửa; Cơ duỗi các ngón; Cơ duỗi ngón út; Cơ duỗi cổ tay trụ; Cơ giạng ngón cái dài; Cơ duỗi ngón cái ngắn; Cơ duỗi ngón cái dài; Cơ duỗi ngón trỏ.",
+    "page": "/ch03/bai-12-than-kinh-chi-tren"
+  },
+  "12.5": {
+    "id": "fig-12-5",
+    "src": "/figs/ch03/fig-12-5.jpg",
+    "caption": "Hình 12.5. Chi phối của thần kinh cơ-bì",
+    "page": "/ch03/bai-12-than-kinh-chi-tren"
+  },
+  "13.1": {
+    "id": "fig-13-1",
+    "src": "/figs/ch03/fig-13-1.jpg",
+    "caption": "Hình 13.1. Sơ đồ đám rối thần kinh thắt lưng-cùng",
+    "page": "/ch03/bai-13-than-kinh-chi-duoi"
+  },
+  "13.2": {
+    "id": "fig-13-2",
+    "src": "/figs/ch03/img-90.jpg",
+    "caption": "Hình 13.2. Chi phối của các thần kinh đùi và bịtChú thích hình: Các cơ thắt lưng; Cơ chậu; Tk đùi; Tk bịt; Nhánh sau tk bịt; Nhánh trước tk bịt; Đ/m đùi; Cơ lược; Các nhánh bì trước; Cơ bịt ngoài; Cơ khép ngắn; Cơ khép dài; Cơ khép lớn; Cơ thon; Nhánh bì của tk bịt; Cơ may; Cơ thẳng đùi; Cơ rộng trong; Cơ rộng ngoài; Cơ rộng giữa; Cơ khớp gối; Tk hiển.",
+    "page": "/ch03/bai-13-than-kinh-chi-duoi"
+  },
+  "13.3": {
+    "id": "fig-13-3",
+    "src": "/figs/ch03/fig-13-3.jpg",
+    "caption": "Hình 13.3. Thần kinh ngồi",
+    "page": "/ch03/bai-13-than-kinh-chi-duoi"
+  },
+  "13.4": {
+    "id": "fig-13-4",
+    "src": "/figs/ch03/img-93.jpg",
+    "caption": "Hình 13.4. Chi phối của thần kinh chàyChú thích hình: Tk ngồi; Tk chày; Tk mác chung; Tk bì bắp chân ngoài; Tk bì bắp chân trong; Tk bắp chân; Cơ bụng chân; Cơ gan chân; Cơ khoeo; Cơ dép; Cơ chày sau; Cơ gấp các ngón chân dài; Cơ gấp ngón cái dài; Tk gan chân trong; Tk gan chân ngoài; Cơ vuông gan chân; Cơ gấp ngón cái ngắn; Cơ giạng ngón cái; Cơ đối chiếu ngón út; Cơ giun I; Cơ giạng ngón út; Cơ gấp ngón út ngắn; Các tk gan ngón chân riêng.",
+    "page": "/ch03/bai-13-than-kinh-chi-duoi"
+  },
+  "13.5": {
+    "id": "fig-13-5",
+    "src": "/figs/ch03/img-96.jpg",
+    "caption": "Hình 13.5. Chi phối của thần kinh mác chungChú thích hình: Tk ngồi; Tk mác chung; Nhánh khớp; Tk mác nông; Tk mác sâu; Cơ chày trước; Cơ duỗi các ngón dài; Cơ mác dài; Cơ mác ngắn; Cơ duỗi ngón cái dài; Cơ mác ba; Cơ duỗi các ngón ngắn; Tk bì mu chân trong; Tk bì mu chân trung gian; Tk bì mu chân ngoài.",
+    "page": "/ch03/bai-13-than-kinh-chi-duoi"
+  },
+  "14.1": {
+    "id": "fig-14-1",
+    "src": "/figs/ch04/img-98.jpg",
+    "caption": "Hình 14.1. Thiết đồ đứng dọc qua nhãn cầuChú thích hình: Phòng trước, Cơ thẳng trên, Thể mi, Củng mạc, Phòng sau, Màng mạch, Võng mạc thị giác, Điểm vàng, Giác mạc, Đồng tử, Điểm mù, Thấu kính, TK thị giác, Kết mạc, Mống mắt, Dây treo thấu kính, Thể kính, Bao thần kinh thị giác.",
+    "page": "/ch04/bai-14-mat-tk-thi-giac"
+  },
+  "14.2": {
+    "id": "fig-14-2",
+    "src": "/figs/ch04/img-99.jpg",
+    "caption": "Hình 14.2. Các cơ ngoài nhãn cầuChú thích hình: Cơ chéo dưới.",
+    "page": "/ch04/bai-14-mat-tk-thi-giac"
+  },
+  "14.3": {
+    "id": "fig-14-3",
+    "src": "/figs/ch04/fig-14-3.jpg",
+    "caption": "Hình 14.3. Bộ lệ",
+    "page": "/ch04/bai-14-mat-tk-thi-giac"
+  },
+  "15.1": {
+    "id": "fig-15-1",
+    "src": "/figs/ch04/img-101.jpg",
+    "caption": "Hình 15.1. Sơ đồ ba phần của taiChú thích hình: Xg búa, Các ống bán khuyên, Xg thái dương, Xg bàn đạp, Xoăn tai, Bóng ống bán khuyên, TK tiền đình, Loa tai, Màng nhĩ, TK VIII, TK ốc tai, Trụ bán khuyên, Ốc tai, Ống tai ngoài, Hòm nhĩ, Tiền đình, Vòi tai.",
+    "page": "/ch04/bai-15-tai-tk-tien-dinh-oc-tai"
+  },
+  "15.2": {
+    "id": "fig-15-2",
+    "src": "/figs/ch04/fig-15-2.jpg",
+    "caption": "Hình 15.2. Cấu trúc của tai trongChú thích hình: Ống bán khuyên trước.",
+    "page": "/ch04/bai-15-tai-tk-tien-dinh-oc-tai"
+  },
+  "15.3": {
+    "id": "fig-15-3",
+    "src": "/figs/ch04/fig-15-3.jpg",
+    "caption": "Hình 15.3. Thiết đồ qua ốc tai",
+    "page": "/ch04/bai-15-tai-tk-tien-dinh-oc-tai"
+  },
+  "15.4": {
+    "id": "fig-15-4",
+    "src": "/figs/ch04/img-104.jpg",
+    "caption": "Hình 15.4. Cơ chế nghe",
+    "page": "/ch04/bai-15-tai-tk-tien-dinh-oc-tai"
+  },
+  "16.1": {
+    "id": "fig-16-1",
+    "src": "/figs/ch04/fig-16-1.jpg",
+    "caption": "Hình 16.1. Thiết đồ đứng ngang qua mũi",
+    "page": "/ch04/bai-16-mui-tk-khuu-giac-hau"
+  },
+  "16.2": {
+    "id": "fig-16-2",
+    "src": "/figs/ch04/img-106.jpg",
+    "caption": "Hình 16.2. Thành ngoài ổ mũi và các lỗ đổ vào của các xoang cạnh mũiChú thích hình: Ngách bướm–sàng, Xoang bướm, Lỗ xoang sàng sau, Lỗ xoang sàng giữa, Lỗ xoang hàm trên, Lỗ hầu của vòi tai.",
+    "page": "/ch04/bai-16-mui-tk-khuu-giac-hau"
+  },
+  "16.3": {
+    "id": "fig-16-3",
+    "src": "/figs/ch04/img-107.jpg",
+    "caption": "Hình 16.3. Thiết đồ đứng dọc qua hầuChú thích hình: Xoang trán, Các xoăn mũi, Ổ mũi, Xoang bướm, Hạnh nhân hầu, Hạnh nhân vòi, Tiền đình mũi, Khẩu cái cứng, Ổ miệng chính thức, Tiền đình miệng, Lưỡi, Cơ hàm móng, Hạnh nhân lưỡi, Xương móng, Thanh quản, Tỵ hầu, Khẩu cái mềm, Khẩu hầu, Thượng thiệt, Thanh hầu, Thực quản.",
+    "page": "/ch04/bai-16-mui-tk-khuu-giac-hau"
+  },
+  "17.1": {
+    "id": "fig-17-1",
+    "src": "/figs/ch04/img-109.jpg",
+    "caption": "Hình 17.1. Hình thể ngoài của thanh quản (A. Nhìn từ trước; B. Nhìn từ sau)Chú thích hình: Sụn thượng thiệt, Xg móng, Màng giáp–móng (d/c giáp–móng bên, d/c giáp–móng giữa), Sừng trên sụn giáp, Khuyết giáp trên, Sụn giáp, Khuyết giáp dưới, Lồi thanh quản, Sụn nhẫn (cung), D/c nhẫn–giáp, Vòng sụn thứ nhất của khí quản, Sụn phễu, Sừng dưới sụn giáp, Mảnh sụn nhẫn, Khí quản.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.2": {
+    "id": "fig-17-2",
+    "src": "/figs/ch04/img-110.jpg",
+    "caption": "Hình 17.2A. Các cơ nội tại của thanh quản — Nhìn từ sauChú thích hình: Cơ phễu–thượng thiệt, Các cơ phễu ngang và chéo, Cơ nhẫn–phễu sau.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.2A": {
+    "id": "fig-17-2",
+    "src": "/figs/ch04/img-110.jpg",
+    "caption": "Hình 17.2A. Các cơ nội tại của thanh quản — Nhìn từ sauChú thích hình: Cơ phễu–thượng thiệt, Các cơ phễu ngang và chéo, Cơ nhẫn–phễu sau.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.2b": {
+    "id": "fig-17-2b",
+    "src": "/figs/ch04/img-111.jpg",
+    "caption": "Hình 17.2B. Các cơ nội tại của thanh quản — Nhìn từ bên (đã cắt một bên sụn giáp)Chú thích hình: Cơ nhẫn–giáp, Cơ giáp–phễu, Mỏm cơ của sụn phễu, Cơ nhẫn–phễu bên, Cơ nhẫn–phễu sau, Mặt khớp giáp, Cơ giáp–thượng thiệt.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.2B": {
+    "id": "fig-17-2b",
+    "src": "/figs/ch04/img-111.jpg",
+    "caption": "Hình 17.2B. Các cơ nội tại của thanh quản — Nhìn từ bên (đã cắt một bên sụn giáp)Chú thích hình: Cơ nhẫn–giáp, Cơ giáp–phễu, Mỏm cơ của sụn phễu, Cơ nhẫn–phễu bên, Cơ nhẫn–phễu sau, Mặt khớp giáp, Cơ giáp–thượng thiệt.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.3": {
+    "id": "fig-17-3",
+    "src": "/figs/ch04/img-112.jpg",
+    "caption": "Hình 17.3. Ổ thanh quản (A. Thiết đồ đứng dọc; B. Thiết đồ đứng ngang)Chú thích hình: Xg móng, Màng giáp–móng, Buồng thanh quản, Sụn giáp, Sụn nhẫn (cung), Sụn nhẫn (mảnh), Tuyến giáp.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.5": {
+    "id": "fig-17-5",
+    "src": "/figs/ch04/img-114.jpg",
+    "caption": "Hình 17.5A. Liên quan của khí quản — Đoạn cổ (thiết đồ ngang qua cổ VI)",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.5A": {
+    "id": "fig-17-5",
+    "src": "/figs/ch04/img-114.jpg",
+    "caption": "Hình 17.5A. Liên quan của khí quản — Đoạn cổ (thiết đồ ngang qua cổ VI)",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.5b": {
+    "id": "fig-17-5b",
+    "src": "/figs/ch04/img-115.jpg",
+    "caption": "Hình 17.5B. Liên quan của khí quản — Đoạn ngực (thiết đồ ngang qua ngực IV)Chú thích hình: Cung ĐM chủ, TK hoành trái, Khí quản, TK lang thang trái, TK thanh quản quặt ngược trái, Sụn sườn II, Tuyến ức, N IV, TM chủ trên, TK hoành phải, Cung TM đơn, TK lang thang phải, Thực quản, Ống ngực.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.5B": {
+    "id": "fig-17-5b",
+    "src": "/figs/ch04/img-115.jpg",
+    "caption": "Hình 17.5B. Liên quan của khí quản — Đoạn ngực (thiết đồ ngang qua ngực IV)Chú thích hình: Cung ĐM chủ, TK hoành trái, Khí quản, TK lang thang trái, TK thanh quản quặt ngược trái, Sụn sườn II, Tuyến ức, N IV, TM chủ trên, TK hoành phải, Cung TM đơn, TK lang thang phải, Thực quản, Ống ngực.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.6": {
+    "id": "fig-17-6",
+    "src": "/figs/ch04/img-116.jpg",
+    "caption": "Hình 17.6. Cấu tạo của khí quảnChú thích hình: Cơ khí quản, Thượng mô, Sợi chun, Lòng khí quản, Các tuyến khí quản, Màng sợi, Sụn khí quản.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.7": {
+    "id": "fig-17-7",
+    "src": "/figs/ch04/img-117.jpg",
+    "caption": "Hình 17.7A. Tuyến giáp và các mạch máu của nó nhìn từ trướcChú thích hình: TM giáp dưới, ĐM và TM giáp trên, TM cảnh trong, TM giáp giữa, TK X, ĐM giáp dưới.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.7A": {
+    "id": "fig-17-7",
+    "src": "/figs/ch04/img-117.jpg",
+    "caption": "Hình 17.7A. Tuyến giáp và các mạch máu của nó nhìn từ trướcChú thích hình: TM giáp dưới, ĐM và TM giáp trên, TM cảnh trong, TM giáp giữa, TK X, ĐM giáp dưới.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.7b": {
+    "id": "fig-17-7b",
+    "src": "/figs/ch04/img-118.png",
+    "caption": "Hình 17.7B. Tuyến giáp và các tuyến cận giáp nhìn từ sauChú thích hình: Thân giáp–cổ, Tuyến cận giáp trên, Tuyến cận giáp dưới, TK quặt ngược.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "17.7B": {
+    "id": "fig-17-7b",
+    "src": "/figs/ch04/img-118.png",
+    "caption": "Hình 17.7B. Tuyến giáp và các tuyến cận giáp nhìn từ sauChú thích hình: Thân giáp–cổ, Tuyến cận giáp trên, Tuyến cận giáp dưới, TK quặt ngược.",
+    "page": "/ch04/bai-17-thanh-quan-khi-quan"
+  },
+  "18.1": {
+    "id": "fig-18-1",
+    "src": "/figs/ch04/img-119.jpg",
+    "caption": "Hình 18.1A. Các phân thuỳ phế quản–phổi — Mặt ngoài",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "18.1A": {
+    "id": "fig-18-1",
+    "src": "/figs/ch04/img-119.jpg",
+    "caption": "Hình 18.1A. Các phân thuỳ phế quản–phổi — Mặt ngoài",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "18.1b": {
+    "id": "fig-18-1b",
+    "src": "/figs/ch04/fig-18-1.jpg",
+    "caption": "Hình 18.1B. Các phân thuỳ phế quản–phổi — Mặt trong",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "18.1B": {
+    "id": "fig-18-1b",
+    "src": "/figs/ch04/fig-18-1.jpg",
+    "caption": "Hình 18.1B. Các phân thuỳ phế quản–phổi — Mặt trong",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "18.2": {
+    "id": "fig-18-2",
+    "src": "/figs/ch04/img-121.jpg",
+    "caption": "Hình 18.2. Mặt sườn của phổi (A. Phổi phải; B. Phổi trái)",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "18.3": {
+    "id": "fig-18-3",
+    "src": "/figs/ch04/img-122.jpg",
+    "caption": "Hình 18.3. Mặt trung thất (mặt trong) của phổi (A. Phổi phải; B. Phổi trái)",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "18.4": {
+    "id": "fig-18-4",
+    "src": "/figs/ch04/img-123.jpg",
+    "caption": "Hình 18.4. Liên quan giữa động mạch phổi và phế quảnChú thích hình: Khí quản, Phế quản chính phải, Phế quản thuỳ trên, ĐM phổi phải, Phế quản thuỳ giữa, Phế quản thuỳ dưới, Phế quản chính trái, ĐM phổi trái, Phế quản thuỳ trên, Phế quản thuỳ dưới.",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "18.5": {
+    "id": "fig-18-5",
+    "src": "/figs/ch04/fig-18-5.jpg",
+    "caption": "Hình 18.5. Sơ đồ phổi và màng phổi",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "18.6": {
+    "id": "fig-18-6",
+    "src": "/figs/ch04/img-125.jpg",
+    "caption": "Hình 18.6. Đối chiếu của màng phổi lên thành ngực trước",
+    "page": "/ch04/bai-18-phe-quan-cuong-phoi-phoi"
+  },
+  "19.1": {
+    "id": "fig-19-1",
+    "src": "/figs/ch05/fig-19-1.jpg",
+    "caption": "Hình 19.1. A: Cấu tạo của mạch máu; B: Van tĩnh mạch",
+    "page": "/ch05/bai-19-he-tuan-hoan-mach-chu-ty"
+  },
+  "19.2": {
+    "id": "fig-19-2",
+    "src": "/figs/ch05/fig-19-2.jpg",
+    "caption": "Hình 19.2. Sơ đồ tuần hoàn phổiChú thích hình: Mao mạch phổi; Thân động mạch phổi.",
+    "page": "/ch05/bai-19-he-tuan-hoan-mach-chu-ty"
+  },
+  "19.3": {
+    "id": "fig-19-3",
+    "src": "/figs/ch05/img-128.jpg",
+    "caption": "Hình 19.3. Sơ đồ tuần hoàn hệ thốngChú thích hình: Các nhánh nuôi đầu và cổ; Các nhánh nuôi chi trên; ĐM chủ; TM chủ trên; TM chủ dưới; Các nhánh nuôi thành ngực; Các nhánh nuôi gan; Các nhánh nuôi chi dưới; TM cửa; Các nhánh nuôi đường tiêu hoá; Các nhánh nuôi thành bụng và thận; Các nhánh nuôi chậu hông.",
+    "page": "/ch05/bai-19-he-tuan-hoan-mach-chu-ty"
+  },
+  "19.4": {
+    "id": "fig-19-4",
+    "src": "/figs/ch05/img-129.jpg",
+    "caption": "Hình 19.4. Tuần hoàn thaiChú thích hình: TM cửa; TM rốn; TM chủ dưới; ĐM chủ bụng; Dây rốn; Bàng quang; ĐM rốn; Rau (nhau) thai; TM gan; Ống TM; Phổi trái; Tâm thất trái; Cung ĐM chủ; Ống ĐM; Thân ĐM phổi; Tâm nhĩ trái; TM chủ trên; Phổi phải; Lỗ bầu dục (Botal); Tâm nhĩ phải; Tâm thất phải; Gan trái.",
+    "page": "/ch05/bai-19-he-tuan-hoan-mach-chu-ty"
+  },
+  "19.5": {
+    "id": "fig-19-5",
+    "src": "/figs/ch05/img-130.jpg",
+    "caption": "Hình 19.5. Các mạch lớn của cơ thểChú thích hình: TM cánh tay - đầu trái; ĐM chậu chung; ĐM chậu ngoài; TM tinh hoàn phải; ĐM tinh hoàn phải; TM chủ trên; ĐM chủ lên; Các TM gan; TM chủ dưới; ĐM thận phải; TM thận phải; Thân ĐM cánh tay - đầu; TM cảnh trong; ĐM cảnh chung trái; TM cánh tay - đầu phải; ĐM và TM dưới đòn trái; Cung ĐM chủ; ĐM phổi trái; Thân ĐM phổi; ĐM chủ ngực; ĐM thân tạng; ĐM tỳ; ĐM mạc treo tràng trên; TM tinh hoàn trái; ĐM mạc treo tràng dưới; ĐM cùng giữa; ĐM chậu trong.",
+    "page": "/ch05/bai-19-he-tuan-hoan-mach-chu-ty"
+  },
+  "19.6": {
+    "id": "fig-19-6",
+    "src": "/figs/ch05/img-131.jpg",
+    "caption": "Hình 19.6. Hệ thống tĩnh mạch chủChú thích hình: TM cánh tay - đầu phải; TM giáp dưới trái; TM cảnh trong trái; TM bán đơn phụ; TM cửa; TM đùi; TM thắt lưng; TM thận; TM dưới đòn trái; TM cánh tay - đầu trái; TM chủ dưới; TM gan; TM bán đơn; TM đơn; TM gian sườn; TM cảnh trong phải; TM ngực trong; TM dưới đòn phải; TM chủ trên; TM chậu chung phải; TM thượng vị dưới; TM chậu ngoài phải; TM chậu trong phải; TM chậu chung trái; TM chậu ngoài trái; TM chậu trong.",
+    "page": "/ch05/bai-19-he-tuan-hoan-mach-chu-ty"
+  },
+  "19.7": {
+    "id": "fig-19-7",
+    "src": "/figs/ch05/img-132.jpg",
+    "caption": "Hình 19.7. Tĩnh mạch cửaChú thích hình: TM mạc treo tràng trên; TM đại tràng giữa; TM tỳ; TM túi mật; TM cửa; Các TM tá - tụy; TM mạc treo tràng dưới; TM vị phải; TM đại tràng trái; Các TM vị - mạc nối phải và trái; Các TM đại tràng sigma; TM trực tràng trên; Các TM đại tràng phải; TM hồi - đại tràng; TM ruột thừa; Các TM hỗng - hồi tràng; TM vị trái; TM vị ngắn; Tỳ.",
+    "page": "/ch05/bai-19-he-tuan-hoan-mach-chu-ty"
+  },
+  "19.8": {
+    "id": "fig-19-8",
+    "src": "/figs/ch05/img-133.jpg",
+    "caption": "Hình 19.8. Vòng nối cửa - chủChú thích hình: Vòng nối trong niêm mạc trực tràng; TM đơn; TM chủ dưới; TM vị trái; Gan; TM mạc treo tràng dưới; Các TM thượng vị dưới; TM cạnh rốn; Vòng nối quanh rốn; Rốn; TM thực quản; Vòng nối trong niêm mạc thực quản; Vòng nối sau phúc mạc; Đại tràng; TM trực tràng trên; Các TM trực tràng giữa; TM trực tràng dưới; Ống hậu môn.",
+    "page": "/ch05/bai-19-he-tuan-hoan-mach-chu-ty"
+  },
+  "20.1": {
+    "id": "fig-20-1",
+    "src": "/figs/ch05/fig-20-1.jpg",
+    "caption": "Hình 20.1. Ống ngực và các thân bạch huyết chínhChú thích hình: Thân phế quản - trung thất phải; Thân cảnh phải; Ống bạch huyết phải; Thân dưới đòn phải; TM chủ trên; TM đơn; Thân cảnh trái; Ống ngực; Thân dưới đòn trái; ĐM chủ ngực; Thực quản; Cơ hoành; Bể dưỡng chấp; Thân thắt lưng; Thân ruột.",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.2": {
+    "id": "fig-20-2",
+    "src": "/figs/ch05/fig-20-2.jpg",
+    "caption": "Hình 20.2. Sơ đồ cấu tạo của một hạch bạch huyết",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.3": {
+    "id": "fig-20-3",
+    "src": "/figs/ch05/fig-20-3.jpg",
+    "caption": "Hình 20.3. Mặt cắt qua lách",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.4": {
+    "id": "fig-20-4",
+    "src": "/figs/ch05/img-137.jpg",
+    "caption": "Hình 20.4. Mặt ức sườn của timChú thích hình: ĐM phổi phải; ĐM chủ lên; TM phổi phải; Tiểu nhĩ phải; Nón động mạch (phễu ĐM phổi); ĐM vành phải; Rãnh vành; Tâm thất phải; TM phổi trái; Tiểu nhĩ trái; ĐM vành trái; Nhánh gian thất trước (ĐM vành trái); TM gian thất trước; Rãnh gian thất trước; Tâm thất trái; Đỉnh tim.",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.5": {
+    "id": "fig-20-5",
+    "src": "/figs/ch05/img-139.jpg",
+    "caption": "Hình 20.5. Đáy tim và mặt hoànhChú thích hình: ĐM dưới đòn trái; Cung ĐM chủ; ĐM phổi trái; TM chủ trên; Tâm nhĩ trái; ĐM phổi phải; Các TM phổi trái; Các TM phổi phải; TM vành phải; Tâm thất trái; ĐM vành phải; TM gian thất sau; Đỉnh tim; ĐM cảnh chung trái; Thân ĐM cánh tay - đầu; Tâm nhĩ phải; Xoang TM vành; TM chủ dưới; TM chếch tâm nhĩ trái; TM vành trái; ĐM vành trái; TM sau tâm thất trái.",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.6": {
+    "id": "fig-20-6",
+    "src": "/figs/ch05/img-140.jpg",
+    "caption": "Hình 20.6. Sơ đồ hình thể trong của timChú thích hình: Tâm nhĩ phải; Tâm thất phải; Tâm thất trái; ĐM cảnh chung trái; ĐM dưới đòn trái; Thân ĐM cánh tay - đầu; ĐM cảnh chung phải; ĐM dưới đòn phải; ĐM phổi phải; TM phổi phải; TM chủ trên; Cung ĐM chủ; ĐM chủ ngực; ĐM phổi trái; TM phổi trái; Tâm nhĩ trái; Van nhĩ - thất trái; Các van thân ĐM phổi và ĐM chủ; Van nhĩ - thất phải; TM chủ dưới.",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.7": {
+    "id": "fig-20-7",
+    "src": "/figs/ch05/fig-20-7.jpg",
+    "caption": "Hình 20.7. Sơ đồ các sợi cơ riêng của tâm thấtChú thích hình: Lỗ nhĩ - thất trái; Lỗ nhĩ - thất phải; Lỗ ĐM chủ; Lỗ thân ĐM phổi.",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.8": {
+    "id": "fig-20-8",
+    "src": "/figs/ch05/img-141.jpg",
+    "caption": "Hình 20.8. Sơ đồ các sợi cơ chung của tâm thấtChú thích hình: Lỗ nhĩ - thất phải; Lỗ nhĩ - thất trái; Lỗ thân ĐM phổi; Lỗ ĐM chủ; Thớ cơ không qua đỉnh tim; Thớ cơ qua đỉnh tim.",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.9": {
+    "id": "fig-20-9",
+    "src": "/figs/ch05/fig-20-9.jpg",
+    "caption": "Hình 20.9. Hệ thống dẫn truyền của tim",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "20.10": {
+    "id": "fig-20-10",
+    "src": "/figs/ch05/img-144.jpg",
+    "caption": "Hình 20.10. Đối chiếu của tim và các lỗ van lên lồng ngựcChú thích hình: Lỗ van ĐM phổi; Lỗ van ĐM chủ; Lỗ van nhĩ - thất trái; Lỗ van nhĩ - thất phải.",
+    "page": "/ch05/bai-20-tim-he-bach-huyet"
+  },
+  "21.1": {
+    "id": "fig-21-1",
+    "src": "/figs/ch05/img-145.png",
+    "caption": "Hình 21.1. Ổ miệngChú thích hình: Cung răng trên; Khẩu cái cứng; Khẩu cái mềm; Lưỡi gà; Cung khẩu cái - lưỡi; Hạnh nhân khẩu cái; Cung khẩu cái - hầu; Nhú ống tiết tuyến nước bọt mang tai; Răng tiền cối số 2; Răng tiền cối số 1; Lưng lưỡi; Răng cửa trung tâm; Răng cửa bên; Răng nanh; Cung răng dưới; Răng cối số 3; Răng cối số 2; Răng cối số 1.",
+    "page": "/ch05/bai-21-mieng-thuc-quan"
+  },
+  "21.2": {
+    "id": "fig-21-2",
+    "src": "/figs/ch05/img-146.jpg",
+    "caption": "Hình 21.2. Ổ miệng",
+    "page": "/ch05/bai-21-mieng-thuc-quan"
+  },
+  "21.3": {
+    "id": "fig-21-3",
+    "src": "/figs/ch05/img-147.jpg",
+    "caption": "Hình 21.3. Các tuyến nước bọt lớnChú thích hình: Tuyến mang tai; Tuyến dưới hàm; Cơ cắn; Tuyến mang tai phụ; Tuyến dưới lưỡi; Cơ hàm - móng; Ống tiết tuyến dưới hàm; Ống tiết tuyến mang tai.",
+    "page": "/ch05/bai-21-mieng-thuc-quan"
+  },
+  "21.4": {
+    "id": "fig-21-4",
+    "src": "/figs/ch05/img-148.jpg",
+    "caption": "Hình 21.4. Cấu tạo của răng",
+    "page": "/ch05/bai-21-mieng-thuc-quan"
+  },
+  "21.5": {
+    "id": "fig-21-5",
+    "src": "/figs/ch05/fig-21-5.jpg",
+    "caption": "Hình 21.5. Liên quan của thực quản",
+    "page": "/ch05/bai-21-mieng-thuc-quan"
+  },
+  "22.1": {
+    "id": "fig-22-1",
+    "src": "/figs/ch05/fig-22-1.jpg",
+    "caption": "Hình 22.1. Các tĩnh mạch lớn ở trung thất trên",
+    "page": "/ch05/bai-22-trung-that-o-bung-phuc-mac"
+  },
+  "22.2": {
+    "id": "fig-22-2",
+    "src": "/figs/ch05/img-151.jpg",
+    "caption": "Hình 22.2. Cung động mạch chủ và các nhánh của nó. Thân động mạch phổi và động mạch chủ lên nằm trong khoang màng ngoài tim đã được cắt bỏChú thích hình: ĐM dưới đòn phải; ĐM dưới đòn trái; Các TK tim; Cung ĐM chủ; TK X trái; ĐM chủ lên; DC ĐM; Các mạch phổi trái; Các mạch phổi phải; Tuyến giáp và khí quản; ĐM cảnh chung trái; TK X và TK quặt ngược; Thân tay - đầu; TM chủ trên; Thân ĐM phổi.",
+    "page": "/ch05/bai-22-trung-that-o-bung-phuc-mac"
+  },
+  "22.3": {
+    "id": "fig-22-3",
+    "src": "/figs/ch05/img-152.jpg",
+    "caption": "Hình 22.3. Thiết đồ đứng dọc qua túi mạc nốiChú thích hình: Mạc nối nhỏ; Lá trước dây chằng vành; Lá sau dây chằng vành; Ngách trên túi mạc nối; Túi mạc nối; Ngách dưới túi mạc nối; Dạ dày; Phúc mạc tạng; Mạc treo đại tràng ngang; Mạc nối lớn; Phúc mạc thành; Mạc treo ruột non.",
+    "page": "/ch05/bai-22-trung-that-o-bung-phuc-mac"
+  },
+  "22.4": {
+    "id": "fig-22-4",
+    "src": "/figs/ch05/img-153.jpg",
+    "caption": "Hình 22.4. Thiết đồ ngang qua túi mạc nốiChú thích hình: Dây chằng tỳ - thận; TM chủ dưới; ĐM chủ bụng; Cuống tỳ; Dây chằng vị - tỳ; Lỗ túi mạc nối; TM cửa; Dạ dày; Ống mật chủ; ĐM gan riêng; Phúc mạc thành; Mạc nối nhỏ.",
+    "page": "/ch05/bai-22-trung-that-o-bung-phuc-mac"
+  },
+  "23.1": {
+    "id": "fig-23-1",
+    "src": "/figs/ch05/fig-23-1.jpg",
+    "caption": "Hình 23.1. Hình thể ngoài của dạ dày",
+    "page": "/ch05/bai-23-da-day-ruot-non-tuy"
+  },
+  "23.2": {
+    "id": "fig-23-2",
+    "src": "/figs/ch05/img-155.jpg",
+    "caption": "Hình 23.2. Liên quan của dạ dàyChú thích hình: ĐM thân tạng; TM chủ dưới; Tuyến thượng thận phải; Bờ cong vị bé; Thận phải; Đầu tụy; Đại tràng lên; Dạ dày; Cơ hoành; Tuyến thượng thận trái; Lách; Bờ cong vị lớn; Đại tràng ngang; Thận trái; Đại tràng xuống; Góc tá-hỗng tràng.",
+    "page": "/ch05/bai-23-da-day-ruot-non-tuy"
+  },
+  "23.3": {
+    "id": "fig-23-3",
+    "src": "/figs/ch05/img-156.png",
+    "caption": "Hình 23.3A. Cấu tạo của dạ dày — Lớp cơChú thích hình: Thực quản; Các sợi cơ chéo; Các sợi cơ vòng; Các sợi cơ dọc.",
+    "page": "/ch05/bai-23-da-day-ruot-non-tuy"
+  },
+  "23.3A": {
+    "id": "fig-23-3",
+    "src": "/figs/ch05/img-156.png",
+    "caption": "Hình 23.3A. Cấu tạo của dạ dày — Lớp cơChú thích hình: Thực quản; Các sợi cơ chéo; Các sợi cơ vòng; Các sợi cơ dọc.",
+    "page": "/ch05/bai-23-da-day-ruot-non-tuy"
+  },
+  "23.3b": {
+    "id": "fig-23-3b",
+    "src": "/figs/ch05/img-157.png",
+    "caption": "Hình 23.3B. Cấu tạo của dạ dày — Lớp niêm mạcChú thích hình: Thực quản; Lỗ tâm vị; Đáy vị; Thân vị; Các nếp vị; Hang môn vị; Cơ thắt môn vị; Lỗ môn vị; Tá tràng.",
+    "page": "/ch05/bai-23-da-day-ruot-non-tuy"
+  },
+  "23.3B": {
+    "id": "fig-23-3b",
+    "src": "/figs/ch05/img-157.png",
+    "caption": "Hình 23.3B. Cấu tạo của dạ dày — Lớp niêm mạcChú thích hình: Thực quản; Lỗ tâm vị; Đáy vị; Thân vị; Các nếp vị; Hang môn vị; Cơ thắt môn vị; Lỗ môn vị; Tá tràng.",
+    "page": "/ch05/bai-23-da-day-ruot-non-tuy"
+  },
+  "23.4": {
+    "id": "fig-23-4",
+    "src": "/figs/ch05/img-158.jpg",
+    "caption": "Hình 23.4. Động mạch thân tạngChú thích hình: ĐM gan chung; Gan (lật lên).",
+    "page": "/ch05/bai-23-da-day-ruot-non-tuy"
+  },
+  "23.5": {
+    "id": "fig-23-5",
+    "src": "/figs/ch05/fig-23-5.jpg",
+    "caption": "Hình 23.5. Tá tràng và tụy (nhìn trước)",
+    "page": "/ch05/bai-23-da-day-ruot-non-tuy"
+  },
+  "24.1": {
+    "id": "fig-24-1",
+    "src": "/figs/ch05/img-160.jpg",
+    "caption": "Hình 24.1A. Các mặt của gan — Mặt hoànhChú thích hình: Cơ hoành; Thuỳ phải; Thuỳ trái; Dây chằng liềm; Túi mật.",
+    "page": "/ch05/bai-24-gan-duong-mat-cuong-gan"
+  },
+  "24.1A": {
+    "id": "fig-24-1",
+    "src": "/figs/ch05/img-160.jpg",
+    "caption": "Hình 24.1A. Các mặt của gan — Mặt hoànhChú thích hình: Cơ hoành; Thuỳ phải; Thuỳ trái; Dây chằng liềm; Túi mật.",
+    "page": "/ch05/bai-24-gan-duong-mat-cuong-gan"
+  },
+  "24.1b": {
+    "id": "fig-24-1b",
+    "src": "/figs/ch05/img-161.jpg",
+    "caption": "Hình 24.1B. Các mặt của gan — Mặt tạngChú thích hình: Thuỳ phải; Thuỳ trái; Dây chằng tròn; Khe dây chằng tròn; Khe dây chằng tĩnh mạch; TM chủ dưới; Thuỳ vuông; Túi mật; Cửa gan; Mỏm đuôi.",
+    "page": "/ch05/bai-24-gan-duong-mat-cuong-gan"
+  },
+  "24.1B": {
+    "id": "fig-24-1b",
+    "src": "/figs/ch05/img-161.jpg",
+    "caption": "Hình 24.1B. Các mặt của gan — Mặt tạngChú thích hình: Thuỳ phải; Thuỳ trái; Dây chằng tròn; Khe dây chằng tròn; Khe dây chằng tĩnh mạch; TM chủ dưới; Thuỳ vuông; Túi mật; Cửa gan; Mỏm đuôi.",
+    "page": "/ch05/bai-24-gan-duong-mat-cuong-gan"
+  },
+  "24.2": {
+    "id": "fig-24-2",
+    "src": "/figs/ch05/fig-24-2.jpg",
+    "caption": "Hình 24.2. Sơ đồ một tiểu thuỳ gan",
+    "page": "/ch05/bai-24-gan-duong-mat-cuong-gan"
+  },
+  "24.3": {
+    "id": "fig-24-3",
+    "src": "/figs/ch05/fig-24-3.jpg",
+    "caption": "Hình 24.3. Đường dẫn mật ngoài gan",
+    "page": "/ch05/bai-24-gan-duong-mat-cuong-gan"
+  },
+  "24.4": {
+    "id": "fig-24-4",
+    "src": "/figs/ch05/fig-24-4.jpg",
+    "caption": "Hình 24.4. Cuống ganChú thích hình: ĐM túi mật.",
+    "page": "/ch05/bai-24-gan-duong-mat-cuong-gan"
+  },
+  "24.5": {
+    "id": "fig-24-5",
+    "src": "/figs/ch05/fig-24-5.jpg",
+    "caption": "Hình 24.5. Mẫu phân chia bình thường của các ống gan.",
+    "page": "/ch05/bai-24-gan-duong-mat-cuong-gan"
+  },
+  "25.1": {
+    "id": "fig-25-1",
+    "src": "/figs/ch05/fig-25-1.jpg",
+    "caption": "Hình 25.1. Sơ đồ các đoạn của ruột già",
+    "page": "/ch05/bai-25-ruot-gia"
+  },
+  "25.2": {
+    "id": "fig-25-2",
+    "src": "/figs/ch05/fig-25-2.jpg",
+    "caption": "Hình 25.2. Manh tràng và ruột thừa",
+    "page": "/ch05/bai-25-ruot-gia"
+  },
+  "26.1": {
+    "id": "fig-26-1",
+    "src": "/figs/ch05/img-168.jpg",
+    "caption": "Hình 26.1. Mặt trước của dạ dày và các động mạch của nóChú thích hình: ĐM vị-mạc nối phải; ĐM vị-mạc nối trái.",
+    "page": "/ch05/bai-26-mach-tk-tieu-hoa-bung"
+  },
+  "25.3": {
+    "id": "fig-25-3",
+    "src": "/figs/ch05/img-169.jpg",
+    "caption": "Hình 25.3. Các động mạch mạc treo tràng trên và mạc treo tràng dướiChú thích hình: Cung mạch viền; ĐM đại tràng góc phải; Hỗng - hồi tràng; ĐM hồi-đại tràng; Đại tràng lên; ĐM mạc treo tràng trên; ĐM đại tràng phải; Tụy; ĐM chủ bụng; ĐM lên; ĐM mạc treo tràng dưới; ĐM đại tràng trái; ĐM sigma; ĐM trực tràng trên.",
+    "page": "/ch05/bai-26-mach-tk-tieu-hoa-bung"
+  },
+  "27.1": {
+    "id": "fig-27-1",
+    "src": "/figs/ch06/img-170.jpg",
+    "caption": "Hình 27.1. Sơ đồ hệ tiết niệuChú thích hình: Tuyến thượng thận, Đm chủ bụng, Tm chủ dưới, Tm thận, Niệu quản, Đm chậu ngoài, Bàng quang, Lỗ niệu quản, Tam giác bàng quang, Tuyến tiền liệt, Trực tràng, Hoành niệu dục, Hành dương vật, Cơ hành xốp, Niệu đạo.",
+    "page": "/ch06/bai-27-than-nieu-quan"
+  },
+  "27.2": {
+    "id": "fig-27-2",
+    "src": "/figs/ch06/fig-27-2.jpg",
+    "caption": "Hình 27.2. Đối chiếu thận lên thành lưng",
+    "page": "/ch06/bai-27-than-nieu-quan"
+  },
+  "27.3": {
+    "id": "fig-27-3",
+    "src": "/figs/ch06/fig-27-3.jpg",
+    "caption": "Hình 27.3. Thiết đồ đứng dọc qua thận phảiChú thích hình: Mạc dưới hoành, Cơ hoành, Ngách sườn - hoành, Ngách gan - thận, Xg sườn XII, Cơ vuông thắt lưng, Tk dưới sườn, Cân cơ vuông thắt lưng, Cân cơ ngang bụng, Cơ chéo bụng trong, Lá trước mạc thận, Đại tràng, Lớp mỡ quanh thận, Lá sau mạc thận, Mạc chậu, Cơ chậu.",
+    "page": "/ch06/bai-27-than-nieu-quan"
+  },
+  "27.4": {
+    "id": "fig-27-4",
+    "src": "/figs/ch06/img-173.jpg",
+    "caption": "Hình 27.4. Thiết đồ nằm ngang qua thậnChú thích hình: Ổ phúc mạc, Thân giao cảm, Thận trái.",
+    "page": "/ch06/bai-27-than-nieu-quan"
+  },
+  "27.5": {
+    "id": "fig-27-5",
+    "src": "/figs/ch06/fig-27-5.jpg",
+    "caption": "Hình 27.5. Các vùng liên quan của thận, nhìn từ trước",
+    "page": "/ch06/bai-27-than-nieu-quan"
+  },
+  "27.6": {
+    "id": "fig-27-6",
+    "src": "/figs/ch06/img-175.jpg",
+    "caption": "Hình 27.6. Thiết đồ đứng ngang qua thậnChú thích hình: Vỏ tuyến thượng thận, Tủy tuyến thượng thận, Cột thận, Vùng tủy, Đài thận lớn, Rốn thận, Nhú thận, Bể thận, Niệu quản, Tháp thận, Đài thận bé, Vùng vỏ, Bao xơ, Mô mỡ quanh xoang thận.",
+    "page": "/ch06/bai-27-than-nieu-quan"
+  },
+  "27.7": {
+    "id": "fig-27-7",
+    "src": "/figs/ch06/fig-27-7.jpg",
+    "caption": "Hình 27.7. Cấu trúc vi thể của thận",
+    "page": "/ch06/bai-27-than-nieu-quan"
+  },
+  "28.1": {
+    "id": "fig-28-1",
+    "src": "/figs/ch06/img-177.png",
+    "caption": "Hình 28.1. Thiết đồ đứng dọc chậu hông nam (sơ đồ)Chú thích hình: Bàng quang, Trực tràng, Đỉnh bàng quang, Túi cùng bàng quang - trực tràng, Phúc mạc, Mặt trên bàng quang, Khoang sau mu, Mặt dưới-bên bàng quang, Niệu đạo, Túi tinh, Đáy bàng quang, Cổ bàng quang, Tuyến tiền liệt.",
+    "page": "/ch06/bai-28-bang-quang-nieu-dao-sinh-duc-nam"
+  },
+  "28.2": {
+    "id": "fig-28-2",
+    "src": "/figs/ch06/img-178.jpg",
+    "caption": "Hình 28.2. Thiết đồ đứng dọc chậu hông nữ (sơ đồ)Chú thích hình: Trực tràng, Đáy bàng quang, Âm đạo, Niệu đạo, Bàng quang, Khoang sau xương mu, Mặt dưới-bên bàng quang, D/c mu - bàng quang, Phúc mạc, Túi cùng bàng quang - tử cung, Mặt trên bàng quang, Các cơ thành bụng trước, Đỉnh bàng quang, Túi cùng tử cung - trực tràng, Tử cung.",
+    "page": "/ch06/bai-28-bang-quang-nieu-dao-sinh-duc-nam"
+  },
+  "28.3": {
+    "id": "fig-28-3",
+    "src": "/figs/ch06/img-180.jpg",
+    "caption": "Hình 28.3. Niệu đạo namChú thích hình: Ống phóng tinh, Tuyến tiền liệt, Tuyến hành niệu đạo, Khoang đáy chậu sâu, Hành xốp, Bìu, Niệu đạo tiền liệt, Niệu đạo màng, Niệu đạo xốp, Cơ hành xốp.",
+    "page": "/ch06/bai-28-bang-quang-nieu-dao-sinh-duc-nam"
+  },
+  "28.4": {
+    "id": "fig-28-4",
+    "src": "/figs/ch06/img-182.png",
+    "caption": "Hình 28.4. Thiết đồ đứng dọc chậu hông nam: các cơ quan sinh dục namChú thích hình: Khớp mu, Bàng quang, Ống dẫn tinh, Bóng ống dẫn tinh, Túi tinh, Trực tràng, Ống phóng tinh, Tuyến tiền liệt, Hậu môn, Vật hang, Niệu đạo, Dương vật, Quy đầu, Bao quy đầu, Lỗ niệu đạo ngoài, Mào tinh hoàn, Bìu, Tinh hoàn.",
+    "page": "/ch06/bai-28-bang-quang-nieu-dao-sinh-duc-nam"
+  },
+  "28.5": {
+    "id": "fig-28-5",
+    "src": "/figs/ch06/img-183.jpg",
+    "caption": "Hình 28.5. Thiết đồ dọc qua tinh hoàn và mào tinhChú thích hình: Ống dẫn tinh, Thừng tinh, Bó mạch của tinh hoàn, Đầu mào tinh, Các ống xuất mào tinh, Thân mào tinh, Đuôi mào tinh, Cực trên tinh hoàn, Tiểu thùy tinh hoàn, Các ống sinh tinh, Lớp áo trắng, Vách tinh hoàn, Cực dưới tinh hoàn.",
+    "page": "/ch06/bai-28-bang-quang-nieu-dao-sinh-duc-nam"
+  },
+  "28.6": {
+    "id": "fig-28-6",
+    "src": "/figs/ch06/fig-28-6.jpg",
+    "caption": "Hình 28.6. Ống dẫn tinh",
+    "page": "/ch06/bai-28-bang-quang-nieu-dao-sinh-duc-nam"
+  },
+  "28.7": {
+    "id": "fig-28-7",
+    "src": "/figs/ch06/img-185.jpg",
+    "caption": "Hình 28.7. Thiết đồ ngang qua thừng tinhChú thích hình: Cơ bìu và mạc cơ bìu, Ống dẫn tinh, Mạc tinh ngoài, Mạc tinh trong, Đm tinh hoàn và đám rối tm hình dây leo.",
+    "page": "/ch06/bai-28-bang-quang-nieu-dao-sinh-duc-nam"
+  },
+  "28.8": {
+    "id": "fig-28-8",
+    "src": "/figs/ch06/img-186.jpg",
+    "caption": "Hình 28.8. Túi tinh và liên quan của nó (nhìn từ sau)Chú thích hình: Bàng quang, Niệu quản, Ống dẫn tinh, Bóng ống dẫn tinh, Túi tinh, Tuyến tiền liệt, Ống phóng tinh, Niệu đạo màng.",
+    "page": "/ch06/bai-28-bang-quang-nieu-dao-sinh-duc-nam"
+  },
+  "29.1": {
+    "id": "fig-29-1",
+    "src": "/figs/ch06/img-187.jpg",
+    "caption": "Hình 29.1. Thiết đồ đứng dọc chậu hông nữ: các cơ quan sinh dục của nữChú thích hình: Vòi tử cung, Buồng trứng, Túi cùng bàng quang - tử cung, Khớp mu, Bàng quang, Niệu đạo, Âm vật, Lỗ niệu đạo ngoài, Môi bé, Môi lớn, Tử cung, Túi cùng tử cung - trực tràng, Cổ tử cung, Trực tràng, Lỗ hậu môn, Hoành niệu dục, Âm đạo.",
+    "page": "/ch06/bai-29-he-sinh-duc-nu"
+  },
+  "29.2": {
+    "id": "fig-29-2",
+    "src": "/figs/ch06/img-188.jpg",
+    "caption": "Hình 29.2. Thiết đồ đứng ngang tử cungChú thích hình: Đáy tử cung, Eo vòi tử cung, Vòi tử cung, Phễu vòi tử cung, Tua vòi, D/c tròn (cắt), D/c riêng buồng trứng, Buồng trứng, Hoàng thể, Nang trứng, Tử cung, Thân tử cung, Buồng tử cung, Đm tử cung, Cổ tử cung, Ống cổ tử cung, Lỗ vào tử cung, Âm đạo.",
+    "page": "/ch06/bai-29-he-sinh-duc-nu"
+  },
+  "29.3": {
+    "id": "fig-29-3",
+    "src": "/figs/ch06/img-189.jpg",
+    "caption": "Hình 29.3. Liên quan của niệu quản và đm tử cung trong đáy dây chằng rộng (nhìn bên)Chú thích hình: Vòi tử cung và mạc treo vòi, Buồng trứng, Mạc treo buồng trứng.",
+    "page": "/ch06/bai-29-he-sinh-duc-nu"
+  },
+  "29.4": {
+    "id": "fig-29-4",
+    "src": "/figs/ch06/fig-29-4.jpg",
+    "caption": "Hình 29.4. Các cơ quan sinh dục ngoài của nữ",
+    "page": "/ch06/bai-29-he-sinh-duc-nu"
+  },
+  "29.5": {
+    "id": "fig-29-5",
+    "src": "/figs/ch06/fig-29-5.jpg",
+    "caption": "Hình 29.5. Tuyến vú",
+    "page": "/ch06/bai-29-he-sinh-duc-nu"
+  },
+  "30.1": {
+    "id": "fig-30-1",
+    "src": "/figs/ch07/img-192.jpg",
+    "caption": "Hình 30.1. Nơron chính thứcChú thích hình: Tế bào thần kinh đệm; Thể Nissl; Nhánh gai; Nhánh bên của sợi trục; Sợi thần kinh; Bao Schwann; Thắt Ranvier; Sợi trục; Cúc tận cùng.",
+    "page": "/ch07/bai-30-dai-cuong-tk-mang-nao-tuy"
+  },
+  "30.2": {
+    "id": "fig-30-2",
+    "src": "/figs/ch07/img-193.jpg",
+    "caption": "Hình 30.2. Các tế bào thần kinh đệmChú thích hình: C. Tế bào sao đệm nguyên sinh chất; D. Tế bào sao đệm sợi.",
+    "page": "/ch07/bai-30-dai-cuong-tk-mang-nao-tuy"
+  },
+  "30.3": {
+    "id": "fig-30-3",
+    "src": "/figs/ch07/img-194.jpg",
+    "caption": "Hình 30.3. Cung phản xạ của tủyChú thích hình: Rễ sau TK sống; Hạch gai; Da; Các sợi TK đến; Synap; Cơ; Nơron cảm giác; Rễ trước TK sống; Các nơron liên hợp; Nơron vận động; Các sợi TK đi; Tủy sống.",
+    "page": "/ch07/bai-30-dai-cuong-tk-mang-nao-tuy"
+  },
+  "30.4": {
+    "id": "fig-30-4",
+    "src": "/figs/ch07/img-195.jpg",
+    "caption": "Hình 30.4. Thần kinh sống và thần kinh giao cảmChú thích hình: Sợi cảm tạng; Sừng bên; Sợi trước hạch; Nhánh thông xám; Hạch trước sống; Tuyến tiêu hóa; Hạch gai; Mạch máu; Nhánh thông trắng; Hạch cạnh sống; Cơ dựng lông; Da; Tuyến mồ hôi; Ngành sau TK sống; Sợi sau hạch; Ngành trước TK sống.",
+    "page": "/ch07/bai-30-dai-cuong-tk-mang-nao-tuy"
+  },
+  "30.5": {
+    "id": "fig-30-5",
+    "src": "/figs/ch07/img-196.jpg",
+    "caption": "Hình 30.5. Màng não – tủyChú thích hình: Xoang TM dọc trên; Màng não cứng; Màng nhện; Khoang dưới nhện; Màng mềm; Lều tiểu não và xoang TM ngang; Đại não; Xương sọ; Cầu não; Tiểu não; Hành não; Tủy sống; Ống trung tâm; Đỉnh nón tủy; Dây tận; Xương cùng; Xương cụt.",
+    "page": "/ch07/bai-30-dai-cuong-tk-mang-nao-tuy"
+  },
+  "30.6": {
+    "id": "fig-30-6",
+    "src": "/figs/ch07/img-197.jpg",
+    "caption": "Hình 30.6. Sơ đồ các lớp màng tủy và khoang dưới nhện tủyChú thích hình: Thân TK sống; Nhánh sau; Rễ trước TK sống; Nhánh trước; Các nhánh thông; Màng tủy cứng; Khoang dưới cứng; Màng nhện; Khoang dưới nhện; Màng mềm; Rễ sau TK sống.",
+    "page": "/ch07/bai-30-dai-cuong-tk-mang-nao-tuy"
+  },
+  "31.1": {
+    "id": "fig-31-1",
+    "src": "/figs/ch07/img-198.jpg",
+    "caption": "Hình 31.1. Hình thể ngoài và phân đoạn tủy sống (A. Mặt bên; B. Mặt trước; C. Mặt sau)Chú thích hình: Mỏm gai ĐS cổ I; TK sống cổ I; Mỏm gai ĐS ngực I; TK sống ngực I; TK sống thắt lưng I; Dây tận; Mỏm gai ĐS cùng I; TK sống cùng I; Rãnh trung gian sau; Khe giữa – trước; Rãnh giữa – sau; Rãnh bên – sau; Phình cổ; Rãnh bên – trước; Phình thắt lưng – cùng.",
+    "page": "/ch07/bai-31-tuy-song"
+  },
+  "31.2": {
+    "id": "fig-31-2",
+    "src": "/figs/ch07/img-200.jpg",
+    "caption": "Hình 31.2. Hình thể ngoài tủy sống (A. Nhìn từ trước; B. Nhìn từ sau)Chú thích hình: Khe giữa – trước; Sừng trước tủy sống; Rãnh bên – sau; Rãnh giữa – sau; Thừng sau; Sừng sau tủy sống; Rễ trước TK sống; Rễ sau TK sống.",
+    "page": "/ch07/bai-31-tuy-song"
+  },
+  "31.3": {
+    "id": "fig-31-3",
+    "src": "/figs/ch07/img-202.jpg",
+    "caption": "Hình 31.3. Thiết đồ ngang qua tủy sốngChú thích hình: Vách giữa – sau; Mép trắng sau; Nhân ngực sau; Sừng bên; Dải mái – tủy và dải lưới – tủy; Dải tủy – tiểu não trước; Nhân sau – sau – ngoài; Nhân sau – ngoài; Nhân trước – ngoài; Nhân trước; Nhân trước – trong; Ống trung tâm; Mép trắng trước; Bó chêm; Bó thon; Dải tủy – tiểu não sau; Dải vỏ – tủy bên; Dải đỏ – tủy; Các bó riêng bên; Dải tủy – đồi thị bên; Dải tủy – đồi thị trước; Dải trám – tủy; Dải tiền đình – tủy; Dải vỏ – tủy trước; Khe giữa – trước; Nhân viền; Chất keo; Nhân riêng; Nhân lưới; Nhân trung tâm; Nhân sau – trong.",
+    "page": "/ch07/bai-31-tuy-song"
+  },
+  "32.1": {
+    "id": "fig-32-1",
+    "src": "/figs/ch07/img-203.jpg",
+    "caption": "Hình 32.1. Mặt trước thân nãoChú thích hình: Thể vú; Chất thủng sau; Cuống đại não; TK sọ III; Rãnh cầu – cuống; Rãnh nền; TK sọ V; TK sọ VI; TK sọ VII và VII'; TK sọ VIII; Rãnh hành – cầu; TK sọ IX; TK sọ X; TK sọ XI; Trám hành; TK sọ XII; Tháp hành; Khe giữa – trước; Thừng trước.",
+    "page": "/ch07/bai-32-than-nao-tieu-nao"
+  },
+  "32.2": {
+    "id": "fig-32-2",
+    "src": "/figs/ch07/img-204.jpg",
+    "caption": "Hình 32.2. Mặt sau của thân nãoChú thích hình: Não thất III; Tuyến tùng; Cuống đại não; Gò trên; Cánh tay gò trên; Gò dưới; Cánh tay gò dưới; TK sọ IV; Hãm màn tủy trên; Màn tủy trên; Các cuống tiểu não; Lồi trong; Gò TK mặt; Rãnh giữa; Sàn não thất IV; Vân tủy – não thất IV; Diện tiền đình; Tam giác TK sọ XII; Chốt não.",
+    "page": "/ch07/bai-32-than-nao-tieu-nao"
+  },
+  "32.3": {
+    "id": "fig-32-3",
+    "src": "/figs/ch07/img-205.jpg",
+    "caption": "Hình 32.3. Thiết đồ ngang qua hành nãoChú thích hình: Mái não thất IV; Nhân TK XII; Nhân cảm tạng TK X; Nhân lưng TK X; Nhân bó đơn độc; Dải tủy – tiểu não sau; Nhân tủy TK V; Sợi thực vật TK X; Bó dọc sau; Nhân hoài nghi; Dải tủy – tiểu não trước; Nhân trám phụ sau; Nhân trám chính; Liềm giữa; Nhân trám phụ giữa; Dải tháp; Dải đỏ – tủy; Các dải tủy – đồi thị.",
+    "page": "/ch07/bai-32-than-nao-tieu-nao"
+  },
+  "32.4": {
+    "id": "fig-32-4",
+    "src": "/figs/ch07/fig-32-4.jpg",
+    "caption": "Hình 32.4. Thiết đồ ngang qua cầu não",
+    "page": "/ch07/bai-32-than-nao-tieu-nao"
+  },
+  "32.5": {
+    "id": "fig-32-5",
+    "src": "/figs/ch07/img-207.jpg",
+    "caption": "Hình 32.5. Thiết đồ ngang trung nãoChú thích hình: Chất xám gò não trên; Nhân vận động TK sọ III; Cống trung não; Cuống tiểu não trên; Nhân đối giao cảm TK sọ III; Liềm bên; Liềm tủy; Liềm giữa; Nhân đỏ; Chất đen; TK sọ III; Các sợi vỏ – cầu; Các sợi vỏ – tủy; Các sợi vỏ – nhân.",
+    "page": "/ch07/bai-32-than-nao-tieu-nao"
+  },
+  "32.6": {
+    "id": "fig-32-6",
+    "src": "/figs/ch07/img-208.jpg",
+    "caption": "Hình 32.6. Hình thể ngoài tiểu não (A. Mặt trên; B. Mặt dưới)Chú thích hình: Khuyết tiểu não trước; Đỉnh; Khe nhất; Tiểu thùy tứ giác (phần trước); Rãnh sau chếch; Chếch; Tiểu thùy tứ giác (phần sau); Tiểu thùy bán nguyệt trên; Tiểu thùy bán nguyệt dưới; Tiểu thùy trung tâm.",
+    "page": "/ch07/bai-32-than-nao-tieu-nao"
+  },
+  "32.7": {
+    "id": "fig-32-7",
+    "src": "/figs/ch07/img-210.jpg",
+    "caption": "Hình 32.7. Sơ đồ các khe, các thùy và các tiểu thùy của tiểu não (Từ I đến X: các phần của nhộng tiểu não)Chú thích hình: Tiểu thùy trung tâm; Tiểu thùy tứ giác trước; Khe nhất; Tiểu thùy tứ giác sau; Khe sau – trên; Khe ngang; Tiểu thùy thon; Thùy trước; Thùy sau; Thùy nhung – cục; Hạnh nhân; Tiểu thùy hai bụng; Khe trước tháp; Cuống nhung; Khe sau – bên; Nhung.",
+    "page": "/ch07/bai-32-than-nao-tieu-nao"
+  },
+  "33.1": {
+    "id": "fig-33-1",
+    "src": "/figs/ch07/img-211.jpg",
+    "caption": "Hình 33.1. Thần kinh khứu giácChú thích hình: Mảnh sàng.",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.2": {
+    "id": "fig-33-2",
+    "src": "/figs/ch07/fig-33-2.jpg",
+    "caption": "Hình 33.2. Thần kinh thị giác",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.3": {
+    "id": "fig-33-3",
+    "src": "/figs/ch07/img-213.jpg",
+    "caption": "Hình 33.3. Các dây thần kinh vận nhãn, ròng rọc và giạngChú thích hình: Cơ chéo trên; Cơ nâng mi trên; Cơ thẳng trên; Cơ thẳng dưới; Cơ chéo dưới; Cơ thẳng ngoài; Các nhân của các dây thần kinh III, IV và VI; Thần kinh giạng (VI); Thần kinh ròng rọc (IV); Các sợi đối giao cảm; Các sợi vận động.",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.4": {
+    "id": "fig-33-4",
+    "src": "/figs/ch07/img-214.jpg",
+    "caption": "Hình 33.4. Thần kinh sinh baChú thích hình: Nhánh trán của thần kinh trán; Thần kinh trên ổ mắt; Thần kinh trên ròng rọc; Nhân trung não của thần kinh V; Nhân cảm giác chính; Nhân vận động; Nhân tủy của thần kinh V; Thần kinh sàng trước; Hạch mi; Thần kinh sàng sau; Thần kinh mũi – mi; Nhánh mũi trong; Nhánh mũi ngoài; Thần kinh mũi – môi; Thần kinh huyệt răng trên – trước; Hạch chân bướm – khẩu cái; Hạch dưới hàm; Hạch tai; Thần kinh tai – thái dương; Cơ thái dương; Cơ chân bướm ngoài; Cơ chân bướm trong; Cơ cắn; Tuyến nước bọt mang tai; Các tuyến nước bọt dưới hàm và dưới lưỡi; Thần kinh hàm móng; Cơ hàm móng; Bụng trước cơ hai bụng; Thần kinh cằm.",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.5": {
+    "id": "fig-33-5",
+    "src": "/figs/ch07/img-215.jpg",
+    "caption": "Hình 33.5. Thần kinh mặtChú thích hình: Gối trong; Nhân vận động; Nhân bọt trên; Nhân bó đơn độc; Thần kinh trung gian; Hạch gối; Gối ngoài; Thần kinh gối – nhĩ; TK ống chân bướm; Hạch chân bướm – khẩu cái; Hạch tai; Đám rối nhĩ; Cơ bàn đạp; Lỗ trâm – chũm; Bụng sau cơ hai bụng; Cơ trâm – móng; Nhánh cổ; Hạch dưới hàm; Nhánh cảm giác vị giác; Các tuyến nước bọt dưới hàm và dưới lưỡi; Các sợi vận động; Các sợi cảm giác; Các sợi đối giao cảm.",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.6": {
+    "id": "fig-33-6",
+    "src": "/figs/ch07/img-216.jpg",
+    "caption": "Hình 33.6. Thần kinh tiền đình – ốc taiChú thích hình: Các nhân tiền đình; Các hạch tiền đình.",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.7": {
+    "id": "fig-33-7",
+    "src": "/figs/ch07/img-217.jpg",
+    "caption": "Hình 33.7. Thần kinh lưỡi – hầuChú thích hình: Nhân bọt dưới; Nhân hoài nghi; Nhân bó đơn độc; Hạch trên; Hạch dưới; Lỗ TM cảnh; Hạch của thần kinh X; Rễ từ thần kinh X (vận động và cảm giác); Thần kinh mặt; Thần kinh gối – nhĩ; Thần kinh đá lớn; Thần kinh đá bé; Thần kinh đá sâu; Thần kinh cảnh – nhĩ; Hạch chân bướm – khẩu cái; Hạch tai; Tuyến nước bọt mang tai; ĐM cảnh trong; Hạch giao cảm cổ trên; Rễ giao cảm (vận mạch); Xoang cảnh và đám rối TK; Đám rối hầu; Cơ trâm – hầu; Các nhánh tới khẩu cái mềm, họng và hạnh nhân; Nhánh cảm giác chung và vị giác cho 1/3 sau của lưỡi; Các sợi vận động; Các sợi cảm giác; Các sợi đối giao cảm; Các sợi giao cảm.",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.8": {
+    "id": "fig-33-8",
+    "src": "/figs/ch07/img-218.jpg",
+    "caption": "Hình 33.8. Thần kinh lang thangChú thích hình: Nhân tủy thần kinh V; Nhân lưng thần kinh X; Nhân bó đơn độc; Nhân hoài nghi; VII; IX; XII; C2, C3, C4; Hạch cổ trên; Nhánh tới loa tai và ống tai ngoài; Cơ nâng màn khẩu cái; Lưỡi gà; Cơ khẩu cái – hầu; Cơ khẩu cái – lưỡi; Cơ vòi – hầu; Các cơ khít hầu; Cơ khít hầu dưới; Cơ nhẫn – giáp; Cơ ức – đòn – chũm; Cơ thang; Thần kinh thanh quản trên; Thần kinh thanh quản quặt ngược; Các cơ của thanh quản; Thần kinh X trái; ĐM dưới đòn phải; Cung ĐM chủ; Các TK tim và đám rối tim; Đám rối phổi; Đám rối thực quản; Dạ dày; Đám rối tạng; Tỳ; Gan; Đáy túi mật; Thận; Tụy; Ruột non; Các sợi cảm giác; Các sợi đối giao cảm; Các sợi vận động.",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.9": {
+    "id": "fig-33-9",
+    "src": "/figs/ch07/img-219.jpg",
+    "caption": "Hình 33.9. Thần kinh phụ",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "33.10": {
+    "id": "fig-33-10",
+    "src": "/figs/ch07/img-220.jpg",
+    "caption": "Hình 33.10. Thần kinh hạ thiệtChú thích hình: Nhân thần kinh hạ thiệt; Ống thần kinh hạ thiệt; Hạch dưới của thần kinh X; Hạch cổ trên; Nhánh nối với hạch giao cảm; ĐM cảnh trong; TM cảnh trong; C3; Rễ trên của quai cổ; Rễ dưới của quai cổ; Quai cổ; Cơ trâm – lưỡi; Cơ dọc trên của lưỡi; Cơ ngang của lưỡi; Cơ thẳng đứng lưỡi; Cơ dọc dưới của lưỡi; Cơ móng – lưỡi; Cơ cằm – lưỡi; Cơ cằm – móng; Cơ vai – móng; Cơ giáp – móng; Cơ ức – móng; Cơ ức – giáp.",
+    "page": "/ch07/bai-33-cac-than-kinh-so"
+  },
+  "34.1": {
+    "id": "fig-34-1",
+    "src": "/figs/ch07/img-221.jpg",
+    "caption": "Hình 34.1. Vùng hạ đồi thị và các nhân vùng hạ đồi thịChú thích hình: Thể trai; Gối thể trai; Lồi thể trai; Vách trong suốt; Vòm; Màng mái; Đám rối mạch mạc trên; Lỗ gian não thất; Đồi thị; Mép dính gian đồi thị; Rãnh hạ đồi; Tuyến tùng; Ngách tùng; Mép sau; Cống trung não; Mép trước; Vùng hạ đồi; Nhân cạnh não thất; Nhân cạnh vòm; Nhân của dải thị giác; Nhân củ xám; Giao thoa thị giác; Ngách giao thoa; Ngách phễu; Tuyến yên; Thể vú.",
+    "page": "/ch07/bai-34-gian-nao-nao-that"
+  },
+  "34.2": {
+    "id": "fig-34-2",
+    "src": "/figs/ch07/img-222.jpg",
+    "caption": "Hình 34.2. Não thất IV",
+    "page": "/ch07/bai-34-gian-nao-nao-that"
+  },
+  "35.1": {
+    "id": "fig-35-1",
+    "src": "/figs/ch07/img-223.jpg",
+    "caption": "Hình 35.1. Mặt trên-ngoài của bán cầu đại nãoChú thích hình: Cực trán; Rãnh trán trên; Hồi trán trên; Rãnh trán dưới; Hồi trán giữa; Hồi trán dưới; Rãnh trước trung tâm; Hồi trước trung tâm; Rãnh trung tâm; Hồi sau trung tâm; Rãnh sau trung tâm; Tiểu thuỳ đỉnh trên; Rãnh nội đỉnh; Tiểu thuỳ đỉnh dưới; Rãnh đỉnh-chẩm; Rãnh bên; Rãnh thái dương trên; Hồi thái dương giữa; Rãnh thái dương dưới; Hồi thái dương dưới.",
+    "page": "/ch07/bai-35-dai-nao"
+  },
+  "35.3": {
+    "id": "fig-35-3",
+    "src": "/figs/ch07/img-225.jpg",
+    "caption": "Hình 35.3. Mặt trong của bán cầu đại nãoChú thích hình: Tiểu thuỳ cạnh trung tâm; Hồi đai; Chẽ viền; Hồi trước chêm; Rãnh thể trai; Rãnh đỉnh-chẩm; Thể trai; Rãnh đai; Thuỳ chẩm (hồi chêm); Hồi trán trong; Rãnh cựa; Móc hải mã; Hồi lưỡi; Eo hồi đai; Rãnh bên phụ; Rãnh hải mã; Hồi thái dương-chẩm trong; Hồi thái dương-chẩm ngoài; Thuỳ thái dương; Hồi cạnh hải mã.",
+    "page": "/ch07/bai-35-dai-nao"
+  },
+  "35.4": {
+    "id": "fig-35-4",
+    "src": "/figs/ch07/img-226.jpg",
+    "caption": "Hình 35.4. Thiết đồ nằm ngang qua đại não cho thấy vị trí của bao trong (bên phải) và các loại sợi tạo nên bao trong (trái)Chú thích hình: Đầu nhân đuôi; Các sợi trán-cầu; Gối thể trai; Sừng trước não thất bên; Trụ trước bao trong; Các sợi đồi-vỏ; Các sợi vỏ-nhân; Gối bao trong; Nhân bèo; Các sợi vỏ-tuỷ; Nhân trước tường; Các sợi đỉnh-chẩm-thái dương-cầu; Tia thị; Trụ sau bao trong; Phần sau bèo của bao trong; Vách trong suốt; Đồi thị; Lồi thể trai; Đuôi nhân đuôi; Sừng sau não thất bên.",
+    "page": "/ch07/bai-35-dai-nao"
+  },
+  "35.5": {
+    "id": "fig-35-5",
+    "src": "/figs/ch07/img-227.jpg",
+    "caption": "Hình 35.5. Thiết đồ đứng ngang qua đại nãoChú thích hình: Trụ sau bao trong; Thể vú; Bèo sẫm; Cầu nhạt; Vùng bất định; Nhân dưới đồi thị; Vòm; Hải mã; Não thất bên; Sừng dưới não thất bên; Đầu nhân đuôi; Đồi thị.",
+    "page": "/ch07/bai-35-dai-nao"
+  },
+  "35.6": {
+    "id": "fig-35-6",
+    "src": "/figs/ch07/fig-35-6.jpg",
+    "caption": "Hình 35.6. Các não thất",
+    "page": "/ch07/bai-35-dai-nao"
+  },
+  "36.1": {
+    "id": "fig-36-1",
+    "src": "/figs/ch07/img-229.png",
+    "caption": "Hình 36.1. Thần kinh sống và thần kinh giao cảmChú thích hình: Tạng; Cơ dựng lông; Sợi cảm tạng; Hạch gai; Da; Sừng bên; Mạch máu; Hạch trước sống; Nhánh thông trắng; Tuyến tiêu hoá; Hạch cạnh sống; Sợi trước hạch; Nhánh thông xám; Tuyến mồ hôi; Ngành sau thần kinh sống; Sợi sau hạch; Ngành trước thần kinh sống.",
+    "page": "/ch07/bai-36-he-tk-tu-chu"
+  },
+  "36.2": {
+    "id": "fig-36-2",
+    "src": "/figs/ch07/img-230.jpg",
+    "caption": "Hình 36.2. Hệ thần kinh tự chủChú thích hình: Hạch mi; Trung não; Hành não; Mắt; Hạch dưới hàm; Các tuyến nước bọt dưới hàm và dưới lưỡi; Hạch tai; Tuyến nước bọt mang tai; Tim; Dạ dày; Hạch tạng; Ruột non; Hạch mạc treo tràng trên; Tuyến thượng thận; Hạch mạc treo tràng dưới; Ruột già; Bàng quang; Thân giao cảm; Hạch cổ trên; Hạch cổ giữa; Hạch cổ dưới; Thần kinh tạng lớn; Thần kinh tạng bé; Đám rối bàng quang; Thần kinh tạng chậu hông.",
+    "page": "/ch07/bai-36-he-tk-tu-chu"
+  },
+  "37.1": {
+    "id": "fig-37-1",
+    "src": "/figs/ch07/img-231.jpg",
+    "caption": "Hình 37.1. Đường dẫn truyền cảm giác đau và nhiệtChú thích hình: Vùng vỏ cảm giác thân thể thứ nhất; Vùng vỏ cảm giác thân thể thứ hai; Thuỳ đỉnh; Vùng mặt; Vùng thân; Chi trên; Đùi; Vùng cẳng chân; Vùng bàn chân; Bàng quang, trực tràng và cơ quan sinh dục; Đồi thị; Nhân bụng sau-bên; Nhân bụng sau-giữa; Nhân nội lá; Nơron hạch sinh ba ở ngang mức cầu não; Dải tuỷ thần kinh V; Nhân tuỷ thần kinh V; Hành não; Cấu tạo lưới; Tuỷ sống (NV); Tuỷ sống (TL IV); Các dải tuỷ-đồi thị và tuỷ-lưới; Dải lưng-bên của Lissauer; Chất keo; Các sợi lên và xuống trong dải lưng-bên; Đầu tận cùng cảm nhận đau và nhiệt; Nơron ở hạch rễ sau; Mép trắng trước.",
+    "page": "/ch07/bai-37-duong-dan-truyen-tk"
+  },
+  "37.2": {
+    "id": "fig-37-2",
+    "src": "/figs/ch07/img-233.jpg",
+    "caption": "Hình 37.2. Đường dẫn truyền các cảm giác bản thể, rung động và phân biệt xúc giác qua bó thon và bó chêmChú thích hình: Vùng vỏ cảm giác thân thể thứ nhất; Thuỳ đỉnh; Mặt; Bàn tay; Cẳng tay; Cánh tay; Thân; Đùi; Cẳng chân; Bàn chân; Đáy chậu; Đồi thị; Liềm giữa; Hành não dưới; Nhân thon; Nhân chêm; Bó chêm; Bó thon; Tuỷ sống (C VIII); Tuỷ sống (TL I); Tuỷ sống (Cg IV); Thoi cơ, những cơ quan thụ cảm da và khớp.",
+    "page": "/ch07/bai-37-duong-dan-truyen-tk"
+  },
+  "37.3": {
+    "id": "fig-37-3",
+    "src": "/figs/ch07/img-234.jpg",
+    "caption": "Hình 37.3. Đường dẫn truyền cảm giác từ thụ thể cơ học ở khớp, da và cơ tới tiểu nãoChú thích hình: Cuống tiểu não trên; Thuỳ trước; Tiểu não; Thuỳ sau; Dải chêm-tiểu não; Nhân chêm phụ; Cuống tiểu não dưới; Dải tuỷ-tiểu não mỏ; Hành não dưới; Bó chêm; Dải tuỷ-tiểu não sau; Tuỷ sống (C VIII); Tuỷ sống (TL I); Dải tuỷ-tiểu não trước; Tuỷ sống (Cg I); Bó thon; Các thụ thể cơ và da; Các thụ thể cơ.",
+    "page": "/ch07/bai-37-duong-dan-truyen-tk"
+  },
+  "37.4": {
+    "id": "fig-37-4",
+    "src": "/figs/ch07/img-235.jpg",
+    "caption": "Hình 37.4. Đường vỏ-tuỷ và một số sợi của đường vỏ-nhânChú thích hình: Ngón chân; Cổ chân; Gối; Hông; Thân; Vai; Khuỷu; Cổ tay; Bàn tay; Ngón tay; Mặt; Trán; Hàm; Môi; Lưỡi; Các cơ đáy chậu; Bao trong; Trung não; Cuống đại não; Nhân vận nhãn; Cầu não; Nhân vận động thần kinh V; Hành não trên; Nhân hoài nghi của thần kinh sọ IX và X; Nhân hoài nghi của thần kinh sọ XI; Nhân thần kinh XII; Tháp hành; Hành não dưới; Bắt chéo tháp; Dải vỏ-nhân; Tuỷ sống; Mép trắng trước; Dải vỏ-tuỷ trước; Dải vỏ-tuỷ bên; Nơron vận động alpha.",
+    "page": "/ch07/bai-37-duong-dan-truyen-tk"
+  },
+  "38.1": {
+    "id": "fig-38-1",
+    "src": "/figs/ch07/img-236.jpg",
+    "caption": "Hình 38.1. Hệ nội tiết",
+    "page": "/ch07/bai-38-he-noi-tiet"
+  },
+  "39.1": {
+    "id": "fig-39-1",
+    "src": "/figs/ch08/img-237.jpg",
+    "caption": "Hình 39.1. Xương sọ: nhìn trướcChú thích hình: Đường khớp giữa trán, Điểm trên gốc mũi, Ổ mắt, Hố thái dương, Ống thị giác, Cung gò má, Xg xoăn mũi dưới, Mỏm chũm, Xg trán, Điểm gốc mũi, Lỗ trên ổ mắt, Xg sàng, Xg bướm, Lỗ dưới ổ mắt, Lồi cầu xg hàm dưới, Lỗ cằm, Xg hàm dưới, Lỗ gò má - mặt, Xg gò má, Ổ mũi, Xg lá mía, Hố nanh, Hố răng cửa, Mỏm gò má (xg trán), Xg thái dương, Xg lệ, Trai trán, Khớp dính hàm dưới, Lồi cằm, Củ cằm, Khớp trán - mũi, Xương mũi, Cung mày, Xg đỉnh, Vách mũi, Gai mũi trước, Lồi nanh, Xg hàm trên, Mỏm huyệt răng, Góc hàm dưới.",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "39.2": {
+    "id": "fig-39-2",
+    "src": "/figs/ch08/img-238.jpg",
+    "caption": "Hình 39.2. Xương sọ: nhìn bênChú thích hình: Trai xương thái dương, Xg đỉnh, Điểm thóp trước - bên, Điểm thóp trước, Xg trán, Đường khớp vành, Đường khớp bướm - đỉnh, Cánh lớn xương bướm, Đường khớp trai, Đường khớp bướm - trán, Đường khớp bướm - gò má, Điểm thóp sau, Đường khớp đỉnh - chũm, Xg chẩm, Đường khớp trán - gò má, Điểm gian mày, Xg gò má, Cung gò má, Xg mũi, Xg lệ, Đường khớp lambda, Ụ chẩm ngoài, Điểm thóp sau - bên, Xg thái dương, Đường khớp chẩm - chũm, Ống tai ngoài, Mỏm chũm, Mỏm trâm, Lồi cầu xg hàm dưới, Góc hàm dưới, Củ khớp, Xg sàng, Đường khớp bướm - trai, Đường khớp gò má - thái dương, Xương hàm trên, Mỏm vẹt, Xương hàm dưới.",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "39.3": {
+    "id": "fig-39-3",
+    "src": "/figs/ch08/img-239.png",
+    "caption": "Hình 39.3. Xương sọ: nhìn từ sauChú thích hình: Đường khớp dọc, Xg đỉnh, Điểm thóp sau, Xg chẩm, Đường khớp lambda, Mỏm chũm, Đường gáy trên, Khuyết chũm, Đường gáy dưới, Xg thái dương, Trai chẩm, Ụ chẩm ngoài, Đường khớp đỉnh - chũm, Điểm thóp sau - bên, Mặt phẳng chẩm, Đường khớp chẩm - chũm, Lỗ chũm, Lồi cầu xg chẩm, Đường gáy giữa, Đường gáy trên cùng, Mặt phẳng gáy.",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "39.4": {
+    "id": "fig-39-4",
+    "src": "/figs/ch08/fig-39-4.jpg",
+    "caption": "Hình 39.4. Xương sọ: nhìn từ trênChú thích hình: Điểm thóp trước.",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "39.5": {
+    "id": "fig-39-5",
+    "src": "/figs/ch08/fig-39-5.jpg",
+    "caption": "Hình 39.5. Mặt ngoài nền sọChú thích hình: Lỗ răng cửa, Xg hàm trên, Mỏm khẩu cái xg hàm trên, Gai mũi sau, Xg lá mía, Gai bướm, Củ khớp, Phần nền xg chẩm, Ống ĐM cảnh, Mỏm chũm, Lỗ chẩm lớn, Xg thái dương, Trai xg chẩm, Ụ chẩm ngoài, Mỏm huyệt răng xg hàm trên, Mảnh trong mỏm chân bướm, Phần ngang xg khẩu cái, Mỏm thái dương xg gò má, Mỏm trâm, Hố hàm dưới, Lỗ trâm - chũm, Mỏm gò má xg thái dương, Lỗ TM cảnh, Khối bên xg chẩm.",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "39.6": {
+    "id": "fig-39-6",
+    "src": "/figs/ch08/fig-39-6.jpg",
+    "caption": "Hình 39.6. Mặt trong nền sọChú thích hình: Rãnh xoang TM ngang, Lỗ sàng, Mào trán, Lỗ tròn, Lỗ rách, Lỗ gai, Ống vô danh, Lỗ ống tai trong, Lỗ TM cảnh, Ống thần kinh hạ thiệt, Lỗ lớn xương chẩm, Rãnh xoang TM sigma, Mào gà, Mảnh sàng và các lỗ sàng, Lỗ ống thị giác, Khe ổ mắt trên, Lỗ bầu dục.",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "39.7": {
+    "id": "fig-39-7",
+    "src": "/figs/ch08/fig-39-7.jpg",
+    "caption": "Hình 39.7. Khớp đội - trục giữa (nhìn trên)",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "39.8": {
+    "id": "fig-39-8",
+    "src": "/figs/ch08/fig-39-8.jpg",
+    "caption": "Hình 39.8. Ổ khớp của khớp thái dương - hàm dưới",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "39.9": {
+    "id": "fig-39-9",
+    "src": "/figs/ch08/fig-39-9.jpg",
+    "caption": "Hình 39.9. Khớp thái dương - hàm dưới nhìn bên",
+    "page": "/ch08/bai-39-xuong-khop-dau"
+  },
+  "40.1": {
+    "id": "fig-40-1",
+    "src": "/figs/ch08/img-246.jpg",
+    "caption": "Hình 40.1. Cột sống nhìn trước (A) và bên (B)Chú thích hình: Đốt đội (C I), Đốt trục (C II), Đốt sống đoạn cổ, Đốt sống đoạn ngực, Đốt sống đoạn thắt lưng, Xg cùng, Xg cụt.",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.2": {
+    "id": "fig-40-2",
+    "src": "/figs/ch08/fig-40-2.jpg",
+    "caption": "Hình 40.2. Hình thể chung của các đốt sống",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.3": {
+    "id": "fig-40-3",
+    "src": "/figs/ch08/img-251.jpg",
+    "caption": "Hình 40.3. Đốt sống cổ I (A) và II (B)",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.4": {
+    "id": "fig-40-4",
+    "src": "/figs/ch08/img-253.jpg",
+    "caption": "Hình 40.4. Đốt sống ngực nhìn từ trên (A) và nhìn bên (B)Chú thích hình: Các hõm sườn.",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.5": {
+    "id": "fig-40-5",
+    "src": "/figs/ch08/img-255.jpg",
+    "caption": "Hình 40.5. Đốt sống thắt lưng (A. Nhìn từ trên; B. Nhìn bên)Chú thích hình: Mỏm gai.",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.6": {
+    "id": "fig-40-6",
+    "src": "/figs/ch08/fig-40-6.jpg",
+    "caption": "Hình 40.6. Xương cùng và xương cụt",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.7": {
+    "id": "fig-40-7",
+    "src": "/figs/ch08/fig-40-7.jpg",
+    "caption": "Hình 40.7. Lồng ngực",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.8": {
+    "id": "fig-40-8",
+    "src": "/figs/ch08/fig-40-8.jpg",
+    "caption": "Hình 40.8. Xương ứcChú thích hình: Khuyết TM cảnh.",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.9": {
+    "id": "fig-40-9",
+    "src": "/figs/ch08/img-260.jpg",
+    "caption": "Hình 40.9. Xương sườnChú thích hình: Củ sườn.",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.10": {
+    "id": "fig-40-10",
+    "src": "/figs/ch08/fig-40-10.jpg",
+    "caption": "Hình 40.10. Khung chậu (nhìn từ trên)",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.11": {
+    "id": "fig-40-11",
+    "src": "/figs/ch08/img-262.jpg",
+    "caption": "Hình 40.11. Chậu hông nam (A) và nữ (B)",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "40.12": {
+    "id": "fig-40-12",
+    "src": "/figs/ch08/img-263.jpg",
+    "caption": "Hình 40.12. Các khớp và dây chằng của cột sống (A và B)",
+    "page": "/ch08/bai-40-xuong-khop-than"
+  },
+  "41.1": {
+    "id": "fig-41-1",
+    "src": "/figs/ch08/fig-41-1.jpg",
+    "caption": "Hình 41.1. Bộ xương chi trên",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.2": {
+    "id": "fig-41-2",
+    "src": "/figs/ch08/img-266.jpg",
+    "caption": "Hình 41.2. Xương vai bên phải nhìn từ trước và sauChú thích hình: Ấn d/c quạ - cùng vai.",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.3": {
+    "id": "fig-41-3",
+    "src": "/figs/ch08/img-267.jpg",
+    "caption": "Hình 41.3. Xương đòn bên phải (A. Nhìn từ trên; B. Nhìn từ dưới)",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.4": {
+    "id": "fig-41-4",
+    "src": "/figs/ch08/img-269.jpg",
+    "caption": "Hình 41.4. Xương cánh tay bên phải, nhìn từ trước (A) và sau (B)Chú thích hình: Cổ phẫu thuật, Chỏm, Cổ giải phẫu, Củ lớn, Rãnh gian củ, Mào củ lớn, Củ bé và mào củ bé, Lồi củ delta, Hố quay, Mỏm trên lồi cầu trong, Mào trên lồi cầu ngoài, Ròng rọc, Mào trên lồi cầu trong, Hố vẹt, Mỏm trên lồi cầu ngoài, Chỏm con, Rãnh TK quay, Hố khuỷu.",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.5": {
+    "id": "fig-41-5",
+    "src": "/figs/ch08/img-271.jpg",
+    "caption": "Hình 41.5. Xương trụ và xương quay bên phải (A. Nhìn từ trước; B. Nhìn từ sau)Chú thích hình: Chỏm xg quay, Khuyết ròng rọc, Mỏm vẹt, Lồi củ trụ, Lồi củ quay, Mào cơ ngửa, Màng gian cốt, Xg quay, Xg trụ, Lỗ của ĐM gian cốt trước, Thừng chéo, Lỗ của ĐM gian cốt sau, Mỏm khuỷu, Mỏm trâm trụ, Mỏm trâm quay.",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.6": {
+    "id": "fig-41-6",
+    "src": "/figs/ch08/fig-41-6.jpg",
+    "caption": "Hình 41.6. Các xương bàn tay bên phải, nhìn từ trước",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.7": {
+    "id": "fig-41-7",
+    "src": "/figs/ch08/img-274.jpg",
+    "caption": "Hình 41.7. Khớp cùng vai - đònChú thích hình: Xg đòn, D/c nón, D/c thang, D/c quạ - đòn, Mỏm cùng, D/c cùng - đòn, D/c cùng - quạ, D/c quạ - cánh tay, Mỏm quạ, Bao khớp, Lỗ mở thông với túi hoạt dịch cơ dưới vai, Bao hoạt dịch gian củ, Xg cánh tay, Xg vai.",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.8": {
+    "id": "fig-41-8",
+    "src": "/figs/ch08/fig-41-8.jpg",
+    "caption": "Hình 41.8. Khớp ức - đòn",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.9": {
+    "id": "fig-41-9",
+    "src": "/figs/ch08/fig-41-9.jpg",
+    "caption": "Hình 41.9. Thiết đồ đứng ngang qua khớp cánh tay",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.10": {
+    "id": "fig-41-10",
+    "src": "/figs/ch08/img-277.jpg",
+    "caption": "Hình 41.10. Thiết đồ đứng ngang khớp khuỷu",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.11": {
+    "id": "fig-41-11",
+    "src": "/figs/ch08/img-278.jpg",
+    "caption": "Hình 41.11. Các dây chằng của khớp khuỷu (A. Nhìn từ trong; B. Nhìn từ ngoài)Chú thích hình: Bao khớp.",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "41.12": {
+    "id": "fig-41-12",
+    "src": "/figs/ch08/img-280.jpg",
+    "caption": "Hình 41.12. Khớp quay - trụ xa, khớp quay - cổ tay và các khớp của bàn tay",
+    "page": "/ch08/bai-41-xuong-khop-chi-tren"
+  },
+  "42.1": {
+    "id": "fig-42-1",
+    "src": "/figs/ch08/img-281.png",
+    "caption": "Hình 42.1. Bộ xương chi dướiChú thích hình: Xg chậu, Xg đùi, Xg chày, Xg mác, Khối xg cổ chân, Các xg đốt bàn chân, Các xg đốt ngón chân.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.2": {
+    "id": "fig-42-2",
+    "src": "/figs/ch08/img-282.jpg",
+    "caption": "Hình 42.2. Mặt ngoài xương chậu bên phảiChú thích hình: Đường mông sau, Gai chậu sau - dưới, Mào chậu, Đường mông trước, Gai chậu trước - trên, Gai chậu trước - dưới, Diện nguyệt, Hố ổ cối, Khuyết ngồi lớn, Gai ngồi, Khuyết ngồi bé, Ống bịt, Ụ ngồi, Ngành xg ngồi, Gai chậu sau - trên, Ngành dưới xg mu, Màng bịt, Xg mu, Củ mu, Đường mông dưới, Ổ cối.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.3": {
+    "id": "fig-42-3",
+    "src": "/figs/ch08/img-283.jpg",
+    "caption": "Hình 42.3. Mặt trong xương chậu bên phảiChú thích hình: Mào chậu, Hố chậu, Gai chậu trước - trên, Gai chậu sau - trên, Diện loa tai, Khuyết ngồi lớn, Gai ngồi, Khuyết ngồi bé, Mặt khớp mu, Ống bịt, Màng bịt, Củ ngồi, Gai chậu trước - dưới, Củ chậu, Đường cung, Lược xg mu, Củ mu, Mào mu.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.4": {
+    "id": "fig-42-4",
+    "src": "/figs/ch08/img-284.jpg",
+    "caption": "Hình 42.4. Xương đùi bên phải (A. Nhìn từ trước; B. Nhìn từ sau)Chú thích hình: Mấu chuyển lớn, Cổ, Chỏm, Thân, Mào trên lồi cầu trong, Củ cơ khép, Mỏm trên lồi cầu ngoài, Lồi cầu ngoài, Mặt bánh chè, Đường gian mấu, Mào gian mấu, Mấu chuyển bé, Đường lược, Lồi củ cơ mông, Mỏm trên lồi cầu trong, Lồi cầu trong, Hố mấu chuyển, Đường ráp, Mép trong, Mào trên lồi cầu ngoài, Diện khoeo, Hố gian lồi cầu, Các lồi cầu trong và ngoài.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.5": {
+    "id": "fig-42-5",
+    "src": "/figs/ch08/img-286.jpg",
+    "caption": "Hình 42.5. Xương chày và xương mác bên phảiChú thích hình: Xg mác, Xg chày, Bờ trước, Mắt cá ngoài, Mắt cá trong, Đỉnh chỏm xg mác, Lồi gian lồi cầu, Lồi cầu ngoài, Lồi cầu trong, Lồi củ chày, Mặt khớp trên, Chỏm xg mác, Đường cơ dép, Mào trong, Diện gian lồi cầu sau, Rãnh gân cơ gấp ngón cái dài, Rãnh gân cơ gấp các ngón dài.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.6": {
+    "id": "fig-42-6",
+    "src": "/figs/ch08/fig-42-6.jpg",
+    "caption": "Hình 42.6. Các xương bàn chân bên phải, nhìn từ trên",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.7": {
+    "id": "fig-42-7",
+    "src": "/figs/ch08/fig-42-7.jpg",
+    "caption": "Hình 42.7. Các xương bàn chân bên phải, nhìn từ dưới",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.8": {
+    "id": "fig-42-8",
+    "src": "/figs/ch08/img-290.jpg",
+    "caption": "Hình 42.8. Thiết đồ ngang qua khớp cùng - chậuChú thích hình: Xg chậu, D/c cùng - chậu trước, Ổ khớp và sụn khớp, Xg cùng, Các d/c cùng - chậu gian cốt và sau.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.9": {
+    "id": "fig-42-9",
+    "src": "/figs/ch08/fig-42-9.jpg",
+    "caption": "Hình 42.9. Thiết đồ ngang qua khớp hông",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.10": {
+    "id": "fig-42-10",
+    "src": "/figs/ch08/fig-42-10.jpg",
+    "caption": "Hình 42.10. Các dây chằng ngoài bao khớp của khớp hông (A. Mặt trước; B. Mặt sau)",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.11": {
+    "id": "fig-42-11",
+    "src": "/figs/ch08/img-293.jpg",
+    "caption": "Hình 42.11. Các mặt khớp trên xương chàyChú thích hình: D/c bắt chéo trước, D/c ngang, D/c bên chày.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.12": {
+    "id": "fig-42-12",
+    "src": "/figs/ch08/img-294.jpg",
+    "caption": "Hình 42.12. Thiết đồ đứng dọc qua khớp gốiChú thích hình: D/c bắt chéo trước.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.13": {
+    "id": "fig-42-13",
+    "src": "/figs/ch08/img-295.jpg",
+    "caption": "Hình 42.13. Thiết đồ đứng ngang qua khớp gối",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.14": {
+    "id": "fig-42-14",
+    "src": "/figs/ch08/img-296.jpg",
+    "caption": "Hình 42.14. Mặt sau khớp gốiChú thích hình: D/c bên chày, Cơ bán mạc, D/c bên mác, D/c khoeo cung, Cơ khoeo, Bao khớp, D/c khoeo chéo.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.15": {
+    "id": "fig-42-15",
+    "src": "/figs/ch08/fig-42-15.jpg",
+    "caption": "Hình 42.15. Thiết đồ đứng ngang qua khớp cổ chân",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "42.16": {
+    "id": "fig-42-16",
+    "src": "/figs/ch08/img-298.png",
+    "caption": "Hình 42.16. Các khớp của bàn chânChú thích hình: Các dây chằng cổ chân, Khớp ngang cổ chân, Dây chằng gian cốt sên - gót, Xg gót, Khớp dưới sên, Các dây chằng chêm - đốt bàn chân, Xg hộp, Xg thuyền, Các dây chằng gian đốt bàn chân.",
+    "page": "/ch08/bai-42-xuong-khop-chi-duoi"
+  },
+  "ch09.img299": {
+    "id": "fig-ch09-img299",
+    "src": "/figs/ch09/img-299.jpg",
+    "caption": "",
+    "page": "/ch09/trac-nghiem-chau-hong-day-chau"
+  }
+}
